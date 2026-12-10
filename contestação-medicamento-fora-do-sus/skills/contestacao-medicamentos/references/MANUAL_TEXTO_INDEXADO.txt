@@ -1,0 +1,772 @@
+P0001 MANUAL DE MEDICAMENTO
+P0004 Sumário:
+P0005 MANUAL DE MEDICAMENTO [LINKS: ]
+P0006 Coordenadoria de Defesa da Saúde Pública - CDSP [LINKS: ]
+P0007 Subsetores na CDSP: [LINKS: ]
+P0008 DIRETRIZ INICIAL DO MANUAL [LINKS: ]
+P0009 Informações Gerais Importantes [LINKS: ]
+P0010 Principais sites: [LINKS: ]
+P0011 Inteligência artificial - IA: [LINKS: ]
+P0012 Redistribuição de processo - prazo: [LINKS: ]
+P0013 Pedidos Cumulados: [LINKS: ]
+P0014 Prazos Processuais: [LINKS: ]
+P0015 Juizado - Exceções aplicadas aos processos de saúde: [LINKS: ]
+P0016 Lista de Comarcas: [LINKS: ]
+P0017 Manifestações processuais mais utilizadas no setor: [LINKS: ]
+P0018 SISTEMAS - FERRAMENTAS [LINKS: ]
+P0019 ● Núcleo de Apoio Técnico do Judiciário - NAJTUS [LINKS: ]
+P0020 ● Sistema Nacional de Regulação - SISREG [LINKS: ]
+P0021 ● Relação Nacional de Medicamentos Essenciais - RENAME [LINKS: ]
+P0022 ● Relação Estadual de Medicamentos - RESME (Estado de MT) [LINKS: ]
+P0023 ● Relação Municipal de Medicamentos Essenciais - REMUME [LINKS: ]
+P0024 ● Comissão Nacional de Incorporação de Tecnologias no Sistema Único de Saúde - CONITEC [LINKS: ]
+P0025 ● Agência Nacional de Vigilância Sanitária - ANVISA [LINKS: ]
+P0026 ● Câmara de Regulação do Mercado de Medicamentos - CMED [LINKS: ]
+P0027 I. Impugnação do Valor da Causa [LINKS: ]
+P0028 II. Impugnação de Orçamentos em Cumprimento de Sentença [LINKS: ]
+P0029 III. Valor de Alçada - 210 Salários Mínimos - Definição de Competência [LINKS: ]
+P0030 ● Sistemas Para Pesquisas Patrimoniais - Importância para o subsetor de Medicamentos: [LINKS: ]
+P0031 ● Sistemas Integrado de Gestão Administrativa - SIGADOC [LINKS: ]
+P0032 MEDICAMENTOS INSERIDOS NO SISTEMA ÚNICO DE SAÚDE - SUS [LINKS: ]
+P0033 MEDICAMENTOS FORA DO SUS [LINKS: ]
+P0034 BLOCO 1 — Medicamentos com registro na ANVISA, não incorporados ao SUS: [LINKS: ]
+P0035 BLOCO 2 — Medicamentos sem registro na ANVISA ou experimentais: [LINKS: ]
+P0036 TEMAS IMPORTANTES PARA SUBSIDIAR A DEFESA - MEDICAMENTOS EM GERAL [LINKS: ]
+P0037 ➢ Tema 1234 + súmula vinculante nº 60 julgado em 16/09/2024 - publicação da ata de julgamento em 19/09/2024: [LINKS: ]
+P0038 I. Competência [LINKS: ]
+P0039 II. Definição de Medicamentos Não Incorporados [LINKS: ]
+P0040 III. Custeio e Ressarcimento Interfederativo [LINKS: ]
+P0041 IV. Análise Judicial do Ato Administrativo [LINKS: ]
+P0042 Súmula Vinculante 60 [LINKS: ]
+P0043 ➢ IMPORTÂNCIA PRÁTICA NO DIA A DIA PARA QUEM MINUTA: [LINKS: ]
+P0044 ➢ Tema 6 + súmula vinculante 61 - julgado em 20/09/2024: [LINKS: ]
+P0045 Do que se trata: [LINKS: ]
+P0046 Recurso Extraordinário interposto pelo Estado do Rio Grande do Norte contra acórdão do TJ local que o condenou a fornecer medicamento não constante nas listas oficiais do SUS. O STF fixou tese com repercussão geral definindo os critérios para fornecimento judicial de medicamentos fora das listas do SUS. [LINKS: ]
+P0047 O tema foi julgado em 20/09/2024, a ata de julgamento publicada em 30/09/2024 e o acórdão publicado em 28/11/2024. [LINKS: ]
+P0048 Obrigações do judiciário (item 3 da tese - sob pena de nulidade): [LINKS: ]
+P0049 Súmula Vinculante nº 61 [LINKS: ]
+P0050 Relevância para a defesa do Estado: [LINKS: ]
+P0051 ➢ Tema 793 - Julgamento: 22 e 23 de maio de 2019: [LINKS: ]
+P0052 Do que se trata: [LINKS: ]
+P0053 O caso concreto envolvia paciente que pleiteou judicialmente o fornecimento do medicamento BOSENTANA (Tracleer 62,5mg/125mg) contra o Estado de Sergipe e a União. O juízo de origem determinou que o Estado fornecesse o fármaco e que a União arcasse com 50% do custo. A União, inconformada com a obrigação de ressarcimento, opôs embargos de declaração ao acórdão do Plenário Virtual que havia reafirmado a jurisprudência sobre responsabilidade solidária. [LINKS: ]
+P0054 O STF aproveitou o julgamento dos embargos para fixar tese de repercussão geral com efeito vinculante sobre a matéria. [LINKS: ]
+P0055 Tese fixada (Tema 793): [LINKS: ]
+P0056 Pontos definidos pelo acórdão: [LINKS: ]
+P0057 ➢ Relação entre o Tema 1234 e o Tema 793 - o que o voto do Min. Gilmar Mendes esclarece - Páginas 92 e 132: [LINKS: ]
+P0058 O ponto central: delimitação de matérias: [LINKS: ]
+P0059 O que foi pactuado no Tema 1234 que afasta o Tema 793: [LINKS: ]
+P0060 O que não está no Tema 1234 (e, portanto, permanece no Tema 793 ou sem cobertura): [LINKS: ]
+P0061 Quadro prático da aplicação: [LINKS: ]
+P0062 ➔ Tema 500 - julgado em 22/05/2019: [LINKS: ]
+P0063 Do que se trata: [LINKS: ]
+P0064 O que ficou definido (Tese Fixada): [LINKS: ]
+P0065 ➔ Tema 1161 - julgado em 21/06/2021: [LINKS: ]
+P0066 ➔ Pontos Relevantes para a Defesa do Estado — Temas 500 e 1161 [LINKS: ]
+P0067 I. COMPETÊNCIA [LINKS: ]
+P0068 ➔ Tema 1313 do STJ: [LINKS: ]
+P0069 ANDAMENTO PROCESSUAL- MINUTA [LINKS: ]
+P0070 Qual o primeiro passo antes de iniciar uma minuta? [LINKS: ]
+P0071 Tabelas - Tópicos - Modelos [LINKS: ]
+P0072 ➔ Tópicos e modelos de peças: [LINKS: ]
+P0073 O que se deve fazer e saber antes de iniciar a elaboração da minuta? [LINKS: ]
+P0074 CONTESTAÇÃO: [LINKS: ]
+P0075 Verificações obrigatórias: [LINKS: ]
+P0076 Quando não houver tópico "Objetivo" no documento, como proceder para fazer a defesa de um medicamento fora do SUS? [LINKS: ]
+P0077 O que se deve analisar na Nota Técnica? [LINKS: ]
+P0078 EMBARGOS DE DECLARAÇÃO: [LINKS: ]
+P0079 AGRAVO DE INSTRUMENTO: [LINKS: ]
+P0080 CONTRARRAZÕES: [LINKS: ]
+P0081 APELAÇÃO: [LINKS: ]
+P0082 AGRAVO INTERNO: [LINKS: ]
+P0083 IMPUGNAÇÃO AO CUMPRIMENTO DE SENTENÇA: [LINKS: ]
+P0084 IMPUGNAÇÃO DE PERÍCIA JUDICIAL: [LINKS: ]
+P0085 PRODUÇÃO DE PROVAS: [LINKS: ]
+P0086 PETIÇÃO DIVERSAS: [LINKS: ]
+P0087 RECLAMAÇÃO CONSTITUCIONAL: [LINKS: ]
+P0088 Critérios para fazer a reclamação: [LINKS: ]
+P0089 OBSERVAÇÃO IMPORTANTE SOBRE A RECLAMAÇÃO: [LINKS: ]
+P0090 E-mail ao Ministério da Saúde - solicitação de depósito judicial [LINKS: ]
+P0091 Rascunho de e-mail para envio [LINKS: ]
+P0094 Coordenadoria de Defesa da Saúde Pública - CDSP
+P0095 O setor em que atuamos é a Coordenadoria de Defesa da Saúde Pública - CDSP, responsável pela defesa processual do Estado nas demandas relacionadas à judicialização da saúde. Assim, sempre que um cidadão ajuíza ação contra o Estado pleiteando o fornecimento de serviços ou produtos de saúde, cabe à CDSP realizar a defesa estatal no respectivo processo.
+P0096 No âmbito do subsetor, atuamos especificamente na defesa do Estado em ações que envolvem o fornecimento de medicamentos. Para tanto, ao longo deste manual, serão apresentadas as particularidades dessa atuação, com destaque para as especificidades da defesa nesse tipo de demanda.
+P0098 Subsetores na CDSP:
+P0099 Dentro da nossa coordenadoria, estamos organizados em setores, uma divisão essencial para a elaboração de defesas específicas e para a construção de tópicos especializados em cada área. Atualmente, essa estrutura é composta por sete áreas, sendo elas:
+P0100 Medicamentos
+P0101 Fora do SUS
+P0102 Tratamento Fora do Domicílio
+P0103 Home Care
+P0104 Terapia
+P0105 Internação compulsória
+P0106 Procedimentos
+P0114 DIRETRIZ INICIAL DO MANUAL
+P0115 Há um vídeo explicativo que orienta, de forma geral, sobre as atividades a serem desempenhadas no subsetor (medicamentos), proporcionando uma compreensão ampla dos conhecimentos necessários. [LINKS: https://drive.google.com/drive/folders/1ib2ydtN5rEzEsfN7RbHnj8kWgNBnUnCn]
+P0116 Leia atentamente o conteúdo deste manual, que servirá de base para a compreensão do setor. Nele estão descritos os sistemas, as estratégias de defesa e os sites utilizados, bem como orientações sobre a utilização de cada ferramenta e modelos aplicáveis.
+P0117 O minutador deve ter conhecimento dos temas e assuntos utilizados em nossas defesas — Temas 1234, 6, 500, 793 e 1161 do STF, Tema 1313 do STJ —, bem como dos modelos disponíveis no SPA e em nossa pasta online de medicamentos.
+P0118 É indispensável que cada minutador atue com compromisso e responsabilidade em relação aos seus processos, evitando erros e a elaboração de minutas desnecessárias. Sempre que surgirem dúvidas — sejam processuais, sejam relacionadas aos modelos de peças — deve-se buscar orientação junto à equipe de correção e, quando necessário, com o pessoal de fora do Fluxo.
+P0119 Como se depreende da leitura deste Manual, um dos pontos mais importantes do setor é a leitura atenta e o entendimento aprofundado do processo. Não se deve, em hipótese alguma, negligenciar essa etapa. A rotina intensa pode levar a análises superficiais e incompletas dos processos e documentos, o que aumenta significativamente o risco de erros — prejudicando não apenas o trabalho da equipe de correção, mas também os demais colegas minutadores.
+P0120 Por fim, um ponto de extrema importância: antes de iniciar uma minuta, VERIFIQUE SE JÁ HÁ MODELO DISPONÍVEL. A verificação é MUITO SIMPLES — basta procurar no SPA, em nosso site "PGEM/MT Saúde" ou no drive de medicamentos (nossa pasta online). Além disso, você pode consultar seus colegas de trabalho, em especial o pessoal de fora do fluxo, que atualmente é o responsável pela criação dos modelos. [LINKS: https://sites.google.com/pge.mt.gov.br/pgemtsaude/in%C3%ADcio | https://drive.google.com/drive/folders/1n7rFiB7m0W3kVQDrNbPn6QidJpAoJi3s]
+P0121 Caso estejam chegando processos com demandas diferentes, para os quais ainda não existam modelos, é fundamental avisar tanto a equipe de correção quanto o pessoal de fora do Fluxo, para que as providências necessárias sejam tomadas.
+P0125 Informações Gerais Importantes
+P0126 A Coordenadoria de Defesa da Saúde Pública - CDSP possui um site que reúne informações essenciais para o funcionamento do setor, como:  [LINKS: https://sites.google.com/pge.mt.gov.br/pgemtsaude/in%C3%ADcio]
+P0127 manual geral da CDSP;
+P0128 documentos com tópicos gerais de defesa;
+P0129 pastas online específicas de cada área; 
+P0130 materiais complementares para aprimoramento das atividades; 
+P0131 planilhas de controle interno; 
+P0132 diretrizes de organização geral;
+P0133 tutoriais;
+P0134 listagem da equipe, entre outros recursos relevantes.
+P0136 Portanto, em caso de dúvida, recomenda-se consultar o site, a fim de verificar se há materiais ou informações que possam auxiliá-lo.
+P0138 Principais sites:
+P0139 Há um documento que contém os principais sites do setor.  [LINKS: https://docs.google.com/document/d/1wajClr9AYSJ90EeiDczZamz6izRXNliC0fdTekonXKI/edit?tab=t.0]
+P0140 Para o setor de medicamentos, há um documento específico que reúne os principais sites utilizados. Ao logar no seu computador, é necessário favoritar esses sites em sua barra de pesquisa. Além disso, ao longo deste manual, também são disponibilizados os respectivos links de acesso. [LINKS: https://docs.google.com/document/d/1dfAb5lMOh1-RGKj5IcM24C8wjajfR-uVQsvqU2LtFvo/edit?tab=t.0]
+P0142 Inteligência artificial - IA:
+P0143 Atualmente, o setor busca otimizar o tempo e aprimorar a qualidade dos textos e das pesquisas por meio do incentivo ao uso de inteligência artificial. Para tanto, já dispomos de acesso a algumas ferramentas de IA. Além disso, há prompts jurídicos previamente estruturados disponíveis no aplicativo “Text Blaze”, que auxiliam na padronização e na eficiência das atividades.
+P0144 As informações podem ser encontradas no manual geral do setor.  [LINKS: https://docs.google.com/document/d/1zCT2VhLyn1S8M2O-y6SaNdAKiky_EBRd/edit]
+P0145 Importante:
+P0146 Como será demonstrado ao longo deste manual, dispomos de diversos tópicos e modelos; para facilitar o acesso aos modelos, basta realizar uma simples pesquisa por palavras-chave no site do NotebookLM para encontrar o conteúdo desejado.
+P0147 Link para acesso: https://notebooklm.google.com/notebook/765cc94d-7dff-4880-9d54-4bcf9fe62f67. [LINKS: https://notebooklm.google.com/notebook/765cc94d-7dff-4880-9d54-4bcf9fe62f67]
+P0150 Redistribuição de processo - prazo:
+P0151 Caso a demanda recebida em sua caixa não esteja relacionada ao setor de medicamentos, é possível requerer sua redistribuição ao setor responsável.
+P0152 O prazo para solicitar a redistribuição é de dois dias úteis. Dessa forma, sempre que houver o recebimento de novos processos, o minutador deve realizar uma análise preliminar, a fim de verificar se a demanda, de fato, pertence ao seu setor.
+P0153 Caso o prazo não seja observado, caberá ao minutador elaborar a minuta adequada à respectiva ação, ainda que não seja originalmente de sua área de atuação.
+P0155 Pedidos Cumulados:
+P0156 Caso, no processo, haja cumulação de pedidos — como, por exemplo: fornecimento de medicamento + home care + produtos fora do SUS ou terapias + consultas —, aplica-se a regra de “absorção”, segundo a qual o pedido de maior complexidade técnica prevalece sobre os demais temas, conforme a seguinte ordem:
+P0158 Medicamento + qualquer outro pedido: distribuição para "Medicamentos".
+P0160 Terapia + qualquer outro pedido (exceto medicamentos): distribuição para "Terapias".
+P0162 Home care + ou energia elétrica + qualquer outro pedido (exceto medicamentos e terapia): distribuição para "Home care".
+P0164 Internação compulsória + qualquer outro pedido (exceto medicamentos, terapia  e "home care" ou energia elétrica): distribuição para "Internação compulsória" (grupo de Home care).
+P0166 TFD + qualquer outro pedido (exceto medicamentos, terapia, "home care" ou energia elétrica e internação compulsória): distribuição para "TFD" (grupo de Home care).
+P0167 Fora do SUS + qualquer outro pedido (exceto medicamentos, terapia, "home care" ou energia elétrica, internação compulsória e TFD): distribuição para "Fora do SUS".
+P0172 Portanto, em nosso subsetor (medicamentos), sempre que houver pedido de medicamento cumulando com quaisquer outros pleitos, caberá ao nosso setor a responsabilidade pela elaboração da defesa de todos os pedidos formulados na ação, abrangendo tanto o medicamento quanto os demais itens eventualmente requeridos.
+P0175 Prazos Processuais:
+P0176 Há fundamentos que permitem sustentar que o período para apresentação de contestação nos Juizados Especiais e na área da Infância e Juventude deve ser estabelecido em 30 dias, ao menos no âmbito das demandas sob responsabilidade do nosso setor. [LINKS: https://docs.google.com/document/d/195jEjjEItn3kDBQwfXtwqq6jDUuju0ru/edit?rtpof=true&sd=true]
+P0177 Deve ser utilizado apenas em última hipótese, quando o prazo concedido já estiver esgotado.
+P0179 Juizado - Exceções aplicadas aos processos de saúde:
+P0180 Em regra, as ações que tratam de matéria de saúde — como pedidos de procedimentos, medicamentos, exames e consultas — e que não ultrapassem o limite de 60 salários mínimos são processadas pelo rito dos Juizados Especiais.
+P0181 Contudo, essa sistemática não se aplica às seguintes hipóteses:
+P0182 demandas em que o autor (beneficiário) seja menor de idade;
+P0183 demandas em que o Ministério Público atue como representante da parte.
+P0185 OBS: em tese, por conta do previsto na Lei 12.153/2009 e Lei 9.099/1995, o Ministério Público não pode estar no Juizado como parte autora. No entanto, quando o MP defende interesse de uma pessoa física individualizada (ex: fornecimento de medicamento), ele atua como substituto processual — ou seja, o titular do direito é a pessoa física, e o MP apenas a representa em juízo. 
+P0186 O MP não está defendendo direito da sociedade (difuso, coletivo ou individual homogêneo). Conforme previsto no art. 2º, §1º, I da Lei 12.153/2009, as exclusões do Juizado são taxativas (mandado de segurança, desapropriação, direitos difusos e coletivos etc.). Ação individual de saúde não está entre elas.
+P0187 Assim, caso seja necessário sustentar que o Ministério Público pode ou deve atuar no Juizado Especial, há um tópico específico disponível no site, na seção “2. Preliminares das contestações”, que pode ser utilizado para esse fim. [LINKS: https://docs.google.com/document/d/128LeApdNakqt-DIeUGicmXawa8Wk6ODX/edit]
+P0189 Lista de Comarcas:
+P0190 Há um documento com a lista das comarcas dos Juizados Especiais. Ao utilizar o tópico de redirecionamento, o minutador deve anexar um print que comprove qual é o juizado da comarca e como ele funciona, seja em regime de vara única ou exclusiva. [LINKS: https://docs.google.com/document/d/1W_0jz4JraH2IeMF1V46QwwHV9g9VZ2M-Yz50oCB7Bns/edit?tab=t.0]
+P0192 Metas do setor:
+P0193 A meta semanal de análise e de elaboração de minutas de peças, considerando uma semana com 5 (cinco) dias úteis, é a seguinte:
+P0195 Cargo
+P0196 Meta de análise e minutagem de peças
+P0197 Residente
+P0198 20
+P0199 Residente + triagem
+P0200 10
+P0201 Assessor + Triagem
+P0202 15
+P0203 Assessor
+P0204 30
+P0206 Manifestações processuais mais utilizadas no setor:
+P0207 •Ofício para Secretaria de Estado de Saúde - SES
+P0208 •Contestação
+P0209 •Embargos de declaração
+P0210 •Agravo de instrumento
+P0211 •Contrarrazões
+P0212 •Apelação
+P0213 •Recurso inominado
+P0214 •Agravo interno
+P0215 •Manifestação simples
+P0216 •Chamamento do feito a ordem
+P0217 •Impugnação ao cumprimento de sentença
+P0218 •Produção de provas
+P0219 •Reclamação constitucional
+P0222 Quais manifestações cabíveis:
+P0223 •Petição Inicial: contestação
+P0224 •Decisão interlocutória: embargos de declaração, agravo de instrumento ou reclamação constitucional
+P0225 •Decisão Monocrática: embargo de declaração ou agravo interno ou reclamação constitucional
+P0226 •Sentença: embargos de declaração, apelação/recurso inominado ou reclamação constitucional
+P0227 •Apelação: contrarrazões
+P0228 •Embargo: contrarrazões de embargo de declaração
+P0229 •Acórdão: embargo de declaração, recurso especial, recurso extraordinário ou reclamação constitucional
+P0232 SISTEMAS - FERRAMENTAS
+P0233 No âmbito do nosso setor, determinadas ferramentas mostram-se essenciais para a análise processual, uma vez que, por meio delas, é possível acessar informações relevantes para o regular andamento dos processos. Dentre elas, destacam-se:
+P0235 Núcleo de Apoio Técnico do Judiciário - NAJTUS
+P0236 Com o objetivo de capacitar os profissionais da área médica que compõe os Núcleos de Apoio Técnico do Poder Judiciário – NATJUS (criado pela Resolução 238/2016), destinados a subsidiar os magistrados com informações técnicas, o Conselho Nacional de Justiça e o Ministério da Saúde celebraram o Termo de Cooperação n. 21/2016, cujo objeto é proporcionar aos Tribunais de Justiça dos Estados e aos Tribunais Regionais Federais subsídios técnicos para a tomada de decisão com base em evidência científica nas ações relacionadas com a saúde, pública e suplementar, visando, assim, aprimorar o conhecimento técnico dos magistrados para solução das demandas, bem como conferindo maior celeridade no julgamento das ações judiciais.
+P0238 Resumindo, o NATJus é uma estrutura especializada criada para fornecer suporte técnico-científico a magistrados em processos de saúde, como pedidos de medicamentos, exames e cirurgias. Baseado em evidências, o núcleo emite notas técnicas que auxiliam juízes na avaliação da urgência e necessidade, qualificando decisões sobre tratamentos não ofertados pelo SUS.
+P0241 Nota Técnica: 
+P0242 É um documento de caráter científico, elaborado pela equipe técnica dos Núcleos de Apoio ao Judiciário (NATJus), que se propõe a responder, de modo preliminar, a uma questão clínica sobre os potenciais efeitos de uma tecnologia para uma condição de saúde vivenciada por um indivíduo. A NT é produzida sob demanda, ou seja, após a solicitação de um juiz como instrumento científico para auxílio da tomada de decisão judicial em um caso específico.
+P0244 Função prática:
+P0245 Em processos de saúde no âmbito do SUS, a atuação do NAT geralmente ocorre por determinação judicial, com solicitação de análise técnica. Essa análise é realizada por meio do cruzamento de dados entre o medicamento solicitado e a documentação apresentada nos autos do processo.
+P0246 Assim, o parecer pode ser favorável, quando há viabilidade e compatibilidade com a oferta do SUS, ou desfavorável, quando a parte autora não preenche com os requisitos para o fornecimento do medicamento. 
+P0247 Portanto, caso o parecer seja desfavorável ou não haja manifestação do NATJUS no processo, deve-se buscar parecer técnico no sistema “E-NATJUS” (sistema gerenciado pelo CNJ), para subsidiar a defesa quanto ao fornecimento do medicamento, podendo ser utilizado como prova emprestada, nos termos do art. 372 do CPC. [LINKS: https://www.pje.jus.br/e-natjus/pesquisaPublica.php]
+P0248 OBS: abaixo, em capítulo específico, será abordada a necessidade de inclusão de tópico referente à exigência de parecer técnico do NATJUS no processo. 
+P0251 Caso não encontre respaldo de NAT pelas vias aqui expostas, há também a possibilidade de procurar no google, digitando o nome do medicamento requisitado juntamente com palavras chaves, como por exemplo: “esilato de nintedanibe fibrose pulmonar idiopatica natjus”etc:
+P0254 Além disso, há no e-NatJus, “revisões sistemáticas”. E o que isso é? Revisões sistemáticas são estudos secundários que mapeiam, avaliam criticamente e sintetizam os resultados de estudos primários disponíveis na literatura que respondem uma mesma pergunta de interesse. A revisão sistemática é considerada uma ferramenta essencial no processo de avaliação da incorporação de tecnologias em um sistema ou serviço de saúde.  [LINKS: https://www.pje.jus.br/e-natjus/parecerTecnico-listar.php]
+P0255 Qual é a importância para nós? Essas revisões sistemáticas servem como base para a defesa de determinado medicamento para uma específica patologia. Suas conclusões podem ser favoráveis à nossa tese, uma vez que, após a análise, pode-se identificar evidências de baixa certeza de que o medicamento XXX possa aumentar a proporção de pacientes com melhor escore global de sintomas quando comparado ao placebo. Além disso, o efeito do medicamento XXX nesse mesmo desfecho permanece incerto, assim como o impacto na proporção de pacientes com eventos adversos graves.
+P0257 Sistema Nacional de Regulação - SISREG
+P0258 O SISREG é uma ferramenta digital desenvolvida pelo Ministério da Saúde para gerenciar e otimizar o fluxo de atendimento no Sistema Único de Saúde (SUS). Ele funciona como um sistema de regulação que organiza o acesso a consultas, exames, cirurgias e leitos hospitalares de média e alta complexidade. [LINKS: https://sisregiii.saude.gov.br/]
+P0261 No âmbito do setor de medicamentos, a consulta ao SISREG é relevante para verificar se a parte autora reside no Estado de Mato Grosso e se realiza tratamento nessa mesma unidade federativa. Caso, a partir de uma análise conjunta do SISREG, do Detranet e dos documentos constantes nos autos, surjam indícios de que o requerente não reside no Estado, deve-se inserir a preliminar de “requerente com domicílio em outra cidade de Mato Grosso: incompetência territorial”, caso tenha dúvidas, conversar com o corretor. 
+P0262 Além disso, nos processos que, para além do fornecimento de medicamentos, também pleiteiam procedimentos — como internações, consultas, cirurgias e exames —, a verificação do SISREG torna-se ainda mais importante. Isso porque, como o setor atua na defesa conjunta dessas demandas, a consulta ao sistema permite identificar a existência (ou não) de solicitações administrativas registradas. Caso tais informações não estejam lançadas no sistema, tal ausência pode ser utilizada como fundamento de defesa, ao evidenciar a inexistência de prévio requerimento administrativo por parte do autor da ação.
+P0264 Relação Nacional de Medicamentos Essenciais - RENAME
+P0265 A Relação Nacional de Medicamentos Essenciais (Rename) é um importante instrumento orientador sobre o uso de medicamentos e insumos no Sistema Único de Saúde (SUS). Atualizada a cada dois anos, a Rename 2024 apresenta os medicamentos disponíveis no SUS em todos os níveis de atenção e organizados por responsabilidades de financiamento.  [LINKS: https://www.gov.br/saude/pt-br/sus | https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D11161.htm]
+P0267 A RENAME pode ser consultada em tempo real ou baixada em formato PDF. [LINKS: https://www.gov.br/saude/pt-br/composicao/sectics/rename]
+P0270 Tempo Real: [LINKS: https://ads.saude.gov.br/servlet/mstrWeb?src=mstrWeb.3140&evt=3140&documentID=642B02B14CCFA8D7D876F3A50C77313B&Server=SRVBIPDF03&Port=0&Project=DMBnafar&]
+P0271 Essa ferramenta digital permite consultar informações atualizadas sobre medicamentos e insumos de forma ágil e prática. Com filtros por nome, tipo de financiamento, forma farmacêutica e outras categorias, o painel eletrônico garante rapidez no acesso às informações e acompanha mudanças na lista em tempo real.
+P0275 PDF:
+P0278 Para nós, de forma “geral”, qual a importância da RENAME? 
+P0279 A RENAME tem como principal importância permitir a identificação do grupo/componente de financiamento da assistência farmacêutica ao qual o medicamento pertence, podendo ser classificado como: básico, 1A, 1B, 2 ou estratégico. 
+P0288 Além de identificar o grupo ao qual o medicamento pertence, é igualmente importante verificar para qual PCDT (Protocolo Clínico e Diretrizes Terapêuticas) a medicação foi incorporada, ou seja, qual patologia ela contempla.
+P0289 Essa identificação é essencial para fins de defesa, uma vez que define a responsabilidade pelo fornecimento do medicamento: se for do componente básico, a responsabilidade é do ente municipal; se for dos componentes 1B ou 2, a responsabilidade é do Estado; e se for 1A ou estratégico, a responsabilidade é da União. A especificidade de cada grupo/componente será detalhada em capítulo próprio.
+P0292 Relação Estadual de Medicamentos - RESME (Estado de MT)
+P0293 A Relação Estadual de Medicamentos de Mato Grosso (RESME-MT) materializa a seleção do elenco dos medicamentos e insumos que satisfazem as necessidades prioritárias de cuidados de saúde da população de Mato Grosso nas diversas linhas do cuidado. [LINKS: https://eses.saude.mt.gov.br/RESME/Informacao.aspx]
+P0294 Além disso, o sistema da RESME de MT, estratifica os medicamentos das listas oficiais do SUS através dos seguintes grupos: componente básico de assistência farmacêutica - CBAF; componente especializado de assistência farmacêutica - CEAF; componente estratégico de assistência farmacêutica - CESAF; lista complementar especializada de Mato Grosso; lista complementar estratégica de Mato Grosso; elenco hospitalar nacional.
+P0296 O sistema web RESME traz as seguintes informações: 
+P0297 (1) lista os medicamentos ofertados pelo SUS; 
+P0298 (2) relaciona o medicamento ao grupo e subgrupo (quando aplicado) de assistência farmacêutica da qual faz parte; 
+P0299 (3) indica para quais CIDs os medicamentos do Componente Especializado da Assistência Farmacêutica (CEAF) estão disponíveis; 
+P0300 (4) informa o ente federado responsável pelo financiamento e aquisição dos medicamentos do Componente Especializado da Assistência Farmacêutica; 
+P0301 (5) mostra a lista de medicamentos e outras tecnologias em saúde que são ofertados somente pelo Sistema Público de Saúde de Mato Grosso; 
+P0302 (6) exibe as últimas incorporações de medicamentos e insumos realizadas em âmbito nacional e estadual; (7) relaciona os medicamentos e insumos a seus respectivos códigos de Classificação Anatômica Terapêutica Química (ATC); 
+P0303 (7) permite consulta de medicamentos disponíveis para algumas doenças e agravos; 
+P0304 (8) propicia consulta a breves informações referentes a cada grupo de medicamentos.
+P0306 Veja-se um print exemplificando:
+P0310 Em resumo, para fins de pesquisa de medicamentos, o RESME de Mato Grosso apresenta um nível de detalhamento mais abrangente do que a RENAME.
+P0313 Relação Municipal de Medicamentos Essenciais - REMUME
+P0314 A REMUME é a Relação Municipal de Medicamentos, que reúne os fármacos fornecidos pelo Município. Esses medicamentos são dispensados nas Unidades Básicas de Saúde, Centros de Saúde e Policlínicas, mediante apresentação de receituário médico. 
+P0315 Cada Município possui sua própria REMUME, embora possa ocorrer de alguns não a terem instituída. Para verificar se determinado Município fornece um medicamento específico, basta consultar o site da respectiva prefeitura ou realizar uma pesquisa no Google utilizando os termos “REMUME Município XXX”.
+P0318 Comissão Nacional de Incorporação de Tecnologias no Sistema Único de Saúde - CONITEC
+P0319 A CONITEC é o órgão colegiado responsável por assessorar o Ministério da Saúde nas decisões sobre quais medicamentos, produtos, procedimentos e protocolos devem ser oferecidos pelo SUS. Criada pela Lei nº 12.401/2011, ela garante que a entrada de novas tecnologias no sistema público seja baseada em evidências científicas de eficácia, segurança e custo-efetividade. [LINKS: https://www.gov.br/conitec/pt-br]
+P0321 Principais Atribuições:
+P0322 Avaliação de Tecnologias: Analisa propostas para incorporação, exclusão ou alteração de tecnologias em saúde (medicamentos, vacinas, equipamentos e testes).
+P0323 Diretrizes Clínicas: Elabora e atualiza os Protocolos Clínicos e Diretrizes Terapêuticas (PCDT), que padronizam o diagnóstico e o tratamento de doenças em todo o Brasil.
+P0324 Participação Social: Coordena mecanismos de transparência, como consultas públicas e audiências, permitindo que pacientes e especialistas contribuam com opiniões e relatos de experiência. 
+P0326 Para as nossas defesas, é importante pesquisar no site da CONITEC se o medicamento já foi analisado e, em caso positivo, verificar se houve parecer de recomendação pela incorporação ou não incorporação ao SUS. Assim, para fins de melhor fundamentação da defesa, a explicação será detalhada em um tópico específico.
+P0327 Para essa consulta, deve-se acessar o site da CONITEC e clicar na opção “Recomendações da CONITEC”, sendo aberta uma página com o painel de recomendações, conforme se observa:
+P0334 Agência Nacional de Vigilância Sanitária - ANVISA
+P0335 O sistema de Consultas da Anvisa é a plataforma oficial para verificar se determinado medicamento possui registro sanitário. Além disso, o Bulário eletrônico permite consultar a bula dos medicamentos, a fim de verificar se a patologia da parte autora está contemplada na indicação aprovada, identificando, inclusive, se o uso é off label ou não. [LINKS: https://consultas.anvisa.gov.br/#/bulario/]
+P0340 Câmara de Regulação do Mercado de Medicamentos - CMED 
+P0341 A consulta à Tabela CMED — que consolida os preços máximos de venda ao governo (PMVG) fixados pela Câmara de Regulação do Mercado de Medicamentos — é uma providência indispensável em demandas de fornecimento de medicamentos.  [LINKS: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/cmed/precos]
+P0342 Sua relevância se manifesta em ao menos três frentes distintas: a impugnação do valor da causa, a impugnação de orçamentos privados apresentados em cumprimento de sentença e a arguição do valor de alçada para fins de fixação de competência.
+P0344 Impugnação do Valor da Causa
+P0345 O valor da causa nas ações de fornecimento de medicamentos costuma ser fixado com base em orçamentos privados trazidos pela parte autora, os quais, não raro, superam significativamente o PMVG regulatório. 
+P0346 Ao consultar a tabela CMED, deve-se identificar o PMVG atualizado do medicamento na alíquota de 17% (icms de MT) e, com esse dado, formular a  impugnação ao valor da causa demonstrando que o montante atribuído pela parte autora é indevido.
+P0347 Exceção: caso seja necessário realizar o cálculo do valor de alçada — em situações em que o processo tramita na Justiça Estadual, mas se verifica, a partir do cálculo, que o valor ultrapassa 210 salários mínimos, caracterizando a competência da Justiça Federal —, o cálculo de impugnação do valor da causa poderá ser feito com alíquota zero, a fim de aproveitar o próprio cálculo do valor de alçada.
+P0349 Impugnação de Orçamentos em Cumprimento de Sentença
+P0350 É na fase de cumprimento de sentença que a consulta à tabela CMED adquire urgência prática. Nessa etapa, a parte exequente apresenta orçamentos privados para embasar bloqueios de verbas públicas, e tais orçamentos frequentemente refletem preços muito acima do PMVG.
+P0351 O Tema 1.234 do STF (RE 1.366.243) é expresso ao vedar, "sob nenhuma hipótese", o pagamento judicial em valor superior ao teto do PMVG; e a Súmula Vinculante nº 60 torna esse comando de observância obrigatória por todos os órgãos do Poder Judiciário e pela Administração Pública.
+P0352 Por isso, a impugnação do valor apresentado pela exequente deve tomar por parâmetro o PMVG calculado à alíquota de 17%.
+P0355 Valor de Alçada - 210 Salários Mínimos - Definição de Competência
+P0356 O valor de alçada é relevante para a definição da competência jurisdicional. Conforme estabelecido no Tema 1234 e na Súmula Vinculante 60 do STF, compete à Justiça Federal o processamento e julgamento das ações cujo custo anual do tratamento ultrapasse 210 salários mínimos.
+P0357 Há duas formas de acessá-la: por meio do download do arquivo em PDF ou pela consulta online no painel de preços de medicamentos:
+P0359 Para consulta pelo painel de preços de medicamentos, deve-se, na página seguinte, selecionar a opção “PMVG”, sendo então aberto o painel de consultas. Nessa etapa, quando necessário, é importante preencher corretamente os campos referentes ao “Estado” e à “Alíquota de ICMS”: [LINKS: https://app.powerbi.com/view?r=eyJrIjoiYjZkZjEyM2YtNzNjYS00ZmQyLTliYTEtNDE2MDc4ZmE1NDEyIiwidCI6ImI2N2FmMjNmLWMzZjMtNGQzNS04MGM3LWI3MDg1ZjVlZGQ4MSJ9&pageName=ReportSection20c576fb69cd2edaea29]
+P0362 OBS: em capítulo específico, será abordada a forma de aplicação da tabela CMED nesses três casos.
+P0364 Sistemas Para Pesquisas Patrimoniais - Importância para o subsetor de Medicamentos:
+P0366 Detranet [LINKS: https://www.detrannet.mt.gov.br/ControleAcesso/]
+P0367 JUCEMAT [LINKS: https://portalservicos.jucemat.mt.gov.br/auth/realms/srmRealm/protocol/openid-connect/auth?response_type=code&client_id=portal_interno&redirect_uri=https%3A%2F%2Fportalservicos.jucemat.mt.gov.br%2FPortalInterno%2Fpages%2Finicial.jsf&state=579ffa40-6a05-4d3d-806b-aca181f061a9&login=true&scope=openid]
+P0368 Ofício Eletrônico [LINKS: https://www.oficioeletronico.com.br/]
+P0370 Esses três são os sistemas mais utilizados pelo setor, sendo essenciais para verificar a existência de veículos, empresas ativas e imóveis em nome da parte autora. Essas informações subsidiam a impugnação do pedido de justiça gratuita na Justiça Comum, bem como a análise de sua capacidade financeira quanto ao requisito “f” do Tema 6 do STF, relativo a medicamentos não incorporados ao SUS, que será tratado em tópico específico.
+P0371 Ressalta-se que, em caso de dúvidas, há informações adicionais disponíveis no manual geral do setor.  [LINKS: https://docs.google.com/document/d/1zCT2VhLyn1S8M2O-y6SaNdAKiky_EBRd/edit]
+P0373 Importante:
+P0374 Também é possível identificar a capacidade financeira da parte autora por meio da análise dos documentos constantes nos autos, tais como: faturas de energia elétrica, boletos de cartão de crédito, endereço residencial em condomínio ou localizado em bairro de alto padrão, bem como laudos e exames que indiquem a realização de consultas com médicos particulares em hospitais de elevado custo, como o Hospital Albert Einstein.
+P0375 Além disso, caso a parte seja funcionária pública, é possível consultar seu holerite por meio do Portal da Transparência do Estado ou do Município em que esteja lotada. 
+P0376 A depender da profissão, também é viável demonstrar eventual capacidade financeira por outros meios; por exemplo, sendo advogada, pode-se pesquisar no PJe a existência de processos em andamento nos quais atue como representante processual, bem como realizar buscas em fontes abertas, como o Google, para verificar a existência de escritório físico ou outras informações relevantes.
+P0378 OBS: caso a parte autora (beneficiária) seja menor de idade, é necessário que faça a pesquisa da capacidade financeira pelo CPF dos pais e/ou de seu representante processual (avós, tios).
+P0382 Sistemas Integrado de Gestão Administrativa - SIGADOC
+P0383 O SIGADOC é o sistema oficial de produção e gestão de documentos digitais utilizado pelo Governo do Estado de Mato Grosso. [LINKS: https://www.sigadoc.mt.gov.br/]
+P0384 Utilização prática no setor de medicamento:
+P0385 A partir das informações da SES (Secretaria de Estado de Saúde) constantes no processo judicial — como ofícios e processos administrativos —, deve-se consultar o SIGADOC para verificar se há registro de que o fornecimento do medicamento está sendo efetivado pela SES, bem como identificar informações sobre seu uso, sua disponibilidade no SUS, a eventual existência de ente responsável e outros dados relevantes para a instrução do processo.
+P0387 Além do que foi exposto nos tópicos anteriores, há, na pasta online de medicamentos, um vídeo explicativo que sintetiza o uso das ferramentas. [LINKS: https://drive.google.com/drive/folders/1ib2ydtN5rEzEsfN7RbHnj8kWgNBnUnCn]
+P0390 MEDICAMENTOS INSERIDOS NO SISTEMA ÚNICO DE SAÚDE - SUS
+P0391 Estrutura Geral:
+P0392 O SUS organiza o acesso a medicamentos por meio de listas padronizadas, cada uma vinculada a um nível de atenção à saúde e a uma esfera de financiamento (federal, estadual ou municipal).
+P0393 Os medicamentos previstos na RENAME são classificados em cinco grupos: Básico, Estratégico, 1A, 1B e 2. Cada grupo possui um ente federativo responsável pelo financiamento e fornecimento: os medicamentos do Componente Básico são de responsabilidade do Município; os do Grupo 1A e os Estratégicos, da União; e os do Grupo 1B e 2, do Estado.
+P0394 Além da RENAME, como mencionado em capítulos anteriores, existem também outras listas de medicamentos incorporadas ao SUS, como a RESME e a REMUME. Assim, é possível consultá-las para verificar se determinado medicamento está ou não incluído.
+P0395 Essa distinção é fundamental para a judicialização da saúde. Identificar o grupo ao qual o medicamento pleiteado pertence é o primeiro passo da defesa, pois define o polo passivo na demanda e o juízo competente. Se a parte autora pleitear medicamento do Grupo 1A, por exemplo, a responsabilidade pelo fornecimento é da União. Caso o processo tramite na Justiça Estadual, deve-se impugnar a competência e requerer o declínio para a Justiça Federal.
+P0396 O segundo passo é verificar se o medicamento está previsto no PCDT correspondente ao diagnóstico da parte autora. Cada medicamento incorporado ao SUS é vinculado a um ou mais Protocolos Clínicos e Diretrizes Terapêuticas específicos, que definem as indicações clínicas para as quais seu fornecimento é devido. Caso o diagnóstico da parte autora não corresponda a nenhum dos PCDTs para os quais o medicamento foi incorporado, ele será considerado off label do SUS — isto é, um medicamento fora do SUS para aquela indicação —, e a linha de defesa se altera substancialmente.
+P0397 A título de exemplo: determinada paciente, portadora de pênfigo vulgar, ajuizou ação pleiteando o fornecimento de Rituximabe. Na RENAME, o Rituximabe pertence ao Grupo 1A e está incorporado apenas para Artrite Reumatoide e Vasculites Associadas aos Anticorpos Anticitoplasma de Neutrófilos (ANCA), não havendo PCDT para pênfigo vulgar. 
+P0398 Nesse cenário, ainda que o medicamento conste na RENAME, ele deve ser tratado, para fins da defesa, como medicamento fora do SUS para aquela indicação. A análise desloca-se, portanto, para os parâmetros fixados pelo STF nos Temas 6 e 1234, que estabelecem os requisitos para a concessão judicial de medicamentos não incorporados ao SUS.
+P0401 RESUMO:
+P0402 A estratégia de defesa varia conforme o grupo ao qual o medicamento pertence, sempre pressupondo a verificação prévia de que ele está incorporado ao SUS para o PCDT correspondente ao diagnóstico da parte autora — caso contrário, a defesa seguirá a linha dos medicamentos fora do SUS, como já exposto.
+P0404 Confirmado que o medicamento está dentro do SUS para a indicação pleiteada, a defesa se orienta da seguinte forma:
+P0405 Para os medicamentos dos Grupos 1B e 2, cuja responsabilidade recai sobre o Estado, a atuação será essencialmente processual.
+P0406 Para os medicamentos do Componente Básico, a defesa deve apontar que a responsabilidade pelo fornecimento é do Município.
+P0407 Para os medicamentos dos Grupos 1A e Estratégico, a responsabilidade é da União. Caso o processo tramite na Justiça Estadual, deve-se requerer o declínio de competência para a Justiça Federal.
+P0408 Definição: PCDT — Protocolos Clínicos e Diretrizes Terapêuticas: elaborados pela CONITEC, definem quem tem direito a determinado medicamento do Componente Especializado (critérios diagnósticos, de inclusão e exclusão, posologia). 
+P0411 MEDICAMENTOS FORA DO SUS
+P0412 Medicamentos fora do SUS são aqueles não disponibilizados pela rede pública de saúde, podendo se enquadrar em dois regimes jurídicos distintos, conforme possuam ou não registro na ANVISA.
+P0413 BLOCO 1 — Medicamentos com registro na ANVISA, não incorporados ao SUS:
+P0414 São regulados principalmente pelos Temas 1.234 e 6 do STF. Enquadram-se nessa categoria:
+P0415 Nunca submetidos à avaliação da CONITEC: o fabricante ou interessado jamais requereu a incorporação;
+P0416 Em processo de avaliação (pendentes): a CONITEC ainda não concluiu a análise;
+P0417 Avaliados e não recomendados: a CONITEC concluiu que a tecnologia não atende aos critérios de incorporação — geralmente por evidências insuficientes, custo desproporcional ao benefício ou existência de alternativa superior já disponível no SUS. A não recomendação não significa que o medicamento seja ineficaz em termos absolutos, mas que ele não superou o limiar de custo-efetividade adotado ou que as evidências científicas são insuficientes;
+P0418 Medicamentos off-label: possuem registro na ANVISA, mas a indicação pleiteada não consta da bula aprovada; ou são incorporados ao SUS, porém a parte autora postula seu fornecimento para indicação terapêutica distinta daquela para a qual foi aprovada a incorporação.
+P0420 BLOCO 2 — Medicamentos sem registro na ANVISA ou experimentais:
+P0421 São regulados pelos Temas 6, 500 e 1.161 do STF, que estabelecem critérios judiciais ainda mais restritivos para o fornecimento. Enquadram-se nessa categoria:
+P0422 Sem registro na ANVISA: o medicamento não passou pelo processo de avaliação sanitária brasileira, o que gera presunção de risco sanitário;
+P0423 Experimentais: em fase de pesquisa clínica, sem aprovação regulatória para uso terapêutico regular.
+P0426 Além do que foi exposto nos tópicos anteriores, há, na pasta online de medicamentos, um vídeo explicativo. [LINKS: https://drive.google.com/drive/folders/1ib2ydtN5rEzEsfN7RbHnj8kWgNBnUnCn]
+P0429 TEMAS IMPORTANTES PARA SUBSIDIAR A DEFESA - MEDICAMENTOS EM GERAL
+P0430 Temas de Repercussão Geral e Súmulas Vinculante do Supremo Tribunal Federal - STF:
+P0431 Tema 1234 - RE 1.366.243/SC, sumulado pela súmula vinculante nº 60; [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15370982407&ext=.pdf]
+P0432 Tema 6 - RE 566471, sumulado pela súmula vinculante nº 61; [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15372397503&ext=.pdf]
+P0433 Tema 793 - RE 855178; [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15342892719&ext=.pdf]
+P0434 Tema 500 - RE 657718; [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15344900727&ext=.pdf]
+P0435 Tema 1161 - RE 1165959; [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15348384226&ext=.pdf]
+P0436 Tema 1313 - Resp 2166690 - STJ.  [LINKS: https://scon.stj.jus.br/SCON/jurisprudencia/toc.jsp?O=JT&b=ACOR&livre=202403227165.REG.%20E%2016/06/2025.FONT.]
+P0437 Tema 1234 + súmula vinculante nº 60 julgado em 16/09/2024 - publicação da ata de julgamento em 19/09/2024:
+P0438 O acórdão versa sobre legitimidade passiva da União e competência da Justiça Federal em demandas que pleiteiam o fornecimento de medicamentos registrados na ANVISA, mas não incorporados ao SUS. O caso originário é do Estado de Santa Catarina, com relatoria do Min. Gilmar Mendes.
+P0439 Para solução consensual, o STF criou uma Comissão Especial composta por entes federativos (União, Estados, Municípios, CONPEG, Defensorias, MPs), que resultou em três acordos interfederativos extrajudiciais. O julgamento homologou parcialmente esses acordos, com condicionantes, fixando as teses vinculantes abaixo. [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15370982407&ext=.pdf]
+P0441 I. Competência
+P0442 Demandas sobre medicamentos não incorporados ao SUS com registro na ANVISA tramitam na Justiça Federal quando o valor do tratamento anual for igual ou superior a 210 salários mínimos, com base no PMVG/CMED alíquota zero.
+P0443 Havendo mais de um medicamento do mesmo princípio ativo, usa-se o de menor valor na lista CMED.
+P0444 Na ausência de valor na CMED, considera-se o valor do tratamento informado na demanda; inexistindo resposta tempestiva da CMED, o juiz analisa com base no orçamento da parte autora.
+P0445 Na cumulação de pedidos, somam-se apenas os valores dos medicamentos não incorporados.
+P0446 Modulação de efeitos: a mudança de competência aplica-se somente a processos ajuizados após a publicação do acórdão no DJe - 19/09/2024.
+P0447 Os processos envolvendo medicamentos do Grupo 1A do CEAF (ou estratégicos) ajuizados antes da publicação da ata de julgamento — fixada em 19/09/2024 como marco da modulação dos efeitos quanto às regras de competência — permanecem tramitando na Justiça Estadual, sem deslocamento de competência. O próprio acórdão veda expressamente a suscitação de conflito negativo de competência nesses casos. A regra que atribui competência à Justiça Federal para tais demandas — em razão da aquisição centralizada pela União — aplica-se exclusivamente aos processos ajuizados após aquela data.
+P0449 II. Definição de Medicamentos Não Incorporados
+P0450 São considerados não incorporados: os ausentes da política pública do SUS; os previstos em PCDTs para finalidades diversas; os sem registro na ANVISA; e os off label sem PCDT ou fora das listas do componente básico.
+P0451 Para medicamentos sem registro na ANVISA, mantém-se a competência federal (Tema 500), com litisconsórcio obrigatório da União.
+P0453 III. Custeio e Ressarcimento Interfederativo
+P0454 Ações na Justiça Federal: custeio integral pela União. Se Estado ou Município for incluído para cumprimento da decisão, não haverá responsabilidade financeira nem ônus de sucumbência para eles — o ressarcimento se dá via repasse Fundo a Fundo (FNS → FES).
+P0455 Ações na Justiça Estadual sobre medicamentos não incorporados: a União ressarcirá Estados e Municípios em 65% dos desembolsos decorrentes de condenações em causas com valor entre 7 e 210 salários mínimos.
+P0456 Para medicamentos oncológicos, ações ajuizadas até 10/06/2024: ressarcimento de 80% pela União;
+P0457 Ações ajuizadas após 10/06/2024: ressarcimento de 80%  pelo prazo de 12 meses a contar da publicação da Portaria GM/MS nº 8.477/2025, após o qual o percentual será revisto na CIT em até 60 dias, com publicação de novo ato normativo (novo item 3.5) - voto em referendo, submetido ao Plenário do STF, para homologação de novo acordo interfederativo firmado na CIT, especificamente sobre medicamentos oncológicos, motivado pela publicação da Portaria GM/MS nº 8.477, de 20/10/2025 (DOU 22/10/2025). [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15381645530&ext=.pdf | https://portal.stf.jus.br/processos/downloadPeca.asp?id=15381645530&ext=.pdf]
+P0458 O valor do medicamento nas ordens judiciais fica limitado ao PMVG, não podendo ser pago valor superior a esse teto a qualquer pessoa física ou jurídica.
+P0460 IV. Análise Judicial do Ato Administrativo
+P0461 Sob pena de nulidade (art. 489, §1º, V e VI, CPC), o Judiciário deve obrigatoriamente analisar o ato administrativo de não incorporação pela CONITEC e a negativa administrativa antes de deferir o medicamento.
+P0462 O controle é de legalidade, não de mérito: o juiz verifica a regularidade do procedimento e a legitimidade dos motivos, sem substituir a vontade do administrador.
+P0463 O ônus da prova é do autor, que deve demonstrar, com base na Medicina Baseada em Evidências (ensaios clínicos randomizados, revisão sistemática ou metanálise), a segurança e eficácia do fármaco e a inexistência de substituto terapêutico no SUS.
+P0464 Relatório médico isolado não é suficiente (STA 175-AgR).
+P0467 Súmula Vinculante 60
+P0468 O acórdão determinou a transformação das teses em Súmula Vinculante, nos termos do art. 103-A da CF, com o seguinte enunciado proposto:
+P0469 "O pedido e a análise administrativos de fármacos na rede pública de saúde, a judicialização do caso, bem ainda seus desdobramentos (administrativos e jurisdicionais), devem observar os termos dos 3 (três) acordos interfederativos (e seus fluxos) homologados pelo Supremo Tribunal Federal, em governança judicial colaborativa, no tema 1.234 da sistemática da repercussão geral (RE 1.366.243)".
+P0470 A SV 60, portanto, é a conversão formal dessas teses em súmula vinculante com efeito erga omnes e vinculante para todos os órgãos do Poder Judiciário e da Administração Pública.
+P0471 Competência nas demandas sobre medicamentos oncológicos - item 6.2 - decisão de 22/10/2025. [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15381645530&ext=.pdf]
+P0472 O acórdão original não detalhou as regras de competência para medicamentos oncológicos incorporados ao SUS. Em 22/10/2025, foi publicada decisão monocrática, especificamente sobre medicamentos oncológicos, motivado pela publicação da Portaria GM/MS nº 8.477, de 20/10/2025 (DOU 22/10/2025). A portaria estabeleceu nova política pública na assistência oncológica, criando grupos de medicamentos, o que exigiu regras específicas de competência:
+P0473 Medicamentos oncológicos incorporados:
+P0474 GRUPO
+P0475 MEDICAMENTO
+P0476 COMPETÊNCIA 
+P0477 1A
+P0478 Aquisição centralizada pelo Ministério da Saúde
+P0479 Justiça Federal
+P0480 1B
+P0481 Aquisição descentralizada
+P0482 Justiça Estadual 
+P0483 Para os não incorporados, mantém-se a regra geral do tema 1.234: Justiça Federal se o valor anual for ≥ 210 SM; Justiça Estadual se inferior a 210 SM.
+P0485 IMPORTÂNCIA PRÁTICA NO DIA A DIA PARA QUEM MINUTA: 
+P0486 O Tema 1.234 trata das regras que governam as demandas judiciais e administrativas sobre fornecimento de medicamentos pelo SUS, abrangendo tanto os incorporados quanto os não incorporados à política pública de saúde. O julgamento do tema resultou na homologação de três acordos interfederativos celebrados entre União, Estados, Municípios e demais entes no âmbito de uma Comissão Especial criada pelo próprio STF.
+P0487 As definições centrais do Tema foram: Competência, Custeio, Análise Judicial e Oncológicos. 
+P0488 Para fins práticos, no dia a dia, é importante saber que processos que possuem tratamento anual superior a 210 salários mínimos a competência é da Justiça Federal. 
+P0489 Portanto, caso o processo esteja na Justiça Estadual e o valor do tratamento anual ultrapassar 210 SM, deve-se requerer o declínio da competência para a Justiça Federal (usar preliminar na contestação, embargar ou agravar se for pertinente).
+P0492 Por fim, há um vídeo explicativo resumindo o Tema.  [LINKS: https://drive.google.com/drive/folders/1ib2ydtN5rEzEsfN7RbHnj8kWgNBnUnCn]
+P0494 Tema 6 + súmula vinculante 61 - julgado em 20/09/2024: 
+P0495 Do que se trata:
+P0496 Recurso Extraordinário interposto pelo Estado do Rio Grande do Norte contra acórdão do TJ local que o condenou a fornecer medicamento não constante nas listas oficiais do SUS. O STF fixou tese com repercussão geral definindo os critérios para fornecimento judicial de medicamentos fora das listas do SUS.
+P0497 O tema foi julgado em 20/09/2024, a ata de julgamento publicada em 30/09/2024 e o acórdão publicado em 28/11/2024. [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15372397503&ext=.pdf]
+P0498 O que ficou definido:
+P0499 É possível, excepcionalmente, a concessão judicial de medicamento registrado na ANVISA mas não incorporado às listas, desde que o autor da ação comprove cumulativamente 6 requisitos, quais sejam:
+P0500 (a) Negativa de fornecimento na via administrativa (conforme Tema 1.234);
+P0501 (b) Ilegalidade do ato de não incorporação pela CONITEC, ausência de pedido de incorporação, ou mora excessiva na apreciação (arts. 19-Q e 19-R da Lei 8.080/1990 e Decreto 7.646/2011);
+P0502 (c) Impossibilidade de substituição por medicamento constante das listas do SUS e dos protocolos clínicos e diretrizes terapêuticas;
+P0503 (d) Comprovação de eficácia, acurácia, efetividade e segurança apenas por evidências científicas de alto nível: ensaios clínicos randomizados, revisão sistemática ou meta-análise;
+P0504 (e) Imprescindibilidade clínica comprovada por laudo médico fundamentado, com descrição do tratamento já realizado;
+P0505 (f) Incapacidade financeira de arcar com o custeio do medicamento.
+P0507 Obrigações do judiciário (item 3 da tese - sob pena de nulidade): 
+P0508 Ao apreciar o pedido, o juiz deverá obrigatoriamente:
+P0509 (a) Analisar o ato administrativo de não incorporação pela CONITEC ou a negativa administrativa, à luz das circunstâncias do caso e da legislação, vedada a incursão no mérito do ato administrativo;
+P0510 (b) Consultar previamente o NATJUS (Núcleo de Apoio Técnico do Poder Judiciário), quando disponível, ou outros especialistas — sendo vedado fundamentar a decisão unicamente em prescrição, relatório ou laudo médico juntado pelo autor;
+P0511 (c) Em caso de deferimento, oficiar aos órgãos competentes para avaliação da possibilidade de incorporação do fármaco no SUS.
+P0513 Súmula Vinculante nº 61
+P0514 Editada na mesma sessão de 20/09/2024 e publicada no DOU em 03/10/2024, tem o seguinte enunciado:
+P0515 "A concessão judicial de medicamento registrado na ANVISA, mas não incorporado às listas de dispensação do Sistema Único de Saúde, deve observar as teses firmadas no julgamento do Tema 6 da Repercussão Geral (RE 566.471)."
+P0516 A súmula vinculante confere efeito vinculante e erga omnes às teses do Tema 6, tornando-as obrigatórias para todo o Poder Judiciário e para a Administração Pública direta e indireta.
+P0518 Relevância para a defesa do Estado:
+P0519 Inverte o ônus da prova — o autor deve comprovar todos os requisitos cumulativamente;
+P0520 Proíbe condenações baseadas apenas em laudo médico unilateral;
+P0521 Exige prévia consulta ao NATJUS;
+P0522 Veda ao juiz adentrar o mérito do ato administrativo da CONITEC;
+P0523 Estabelece a esgotamento da via administrativa como condição prévia;
+P0524 Exige evidências científicas de alto nível (ECR, revisão sistemática ou meta-análise) — não basta prescrição médica.
+P0526 Por fim, há um vídeo explicativo resumindo o Tema.  [LINKS: https://drive.google.com/drive/folders/1ib2ydtN5rEzEsfN7RbHnj8kWgNBnUnCn]
+P0528 Tema 793 - Julgamento: 22 e 23 de maio de 2019: 
+P0529 Do que se trata:
+P0530 O caso concreto envolvia paciente que pleiteou judicialmente o fornecimento do medicamento BOSENTANA (Tracleer 62,5mg/125mg) contra o Estado de Sergipe e a União. O juízo de origem determinou que o Estado fornecesse o fármaco e que a União arcasse com 50% do custo. A União, inconformada com a obrigação de ressarcimento, opôs embargos de declaração ao acórdão do Plenário Virtual que havia reafirmado a jurisprudência sobre responsabilidade solidária.
+P0531 O STF aproveitou o julgamento dos embargos para fixar tese de repercussão geral com efeito vinculante sobre a matéria.
+P0533 Tese fixada (Tema 793): [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15342892719&ext=.pdf]
+P0534 Os entes da federação, em decorrência da competência comum, são solidariamente responsáveis nas demandas prestacionais na área da saúde, e diante dos critérios constitucionais de descentralização e hierarquização, compete à autoridade judicial direcionar o cumprimento conforme as regras de repartição de competências e determinar o ressarcimento a quem suportou o ônus financeiro.
+P0535 Pontos definidos pelo acórdão:
+P0536 Responsabilidade solidária confirmada União, Estados e Municípios são solidariamente responsáveis pelo fornecimento de tratamento médico adequado. Qualquer um deles pode figurar sozinho ou em conjunto no polo passivo das ações de saúde.
+P0537 Poder-dever judicial de direcionamento Reconhecida a solidariedade, o juiz não está obrigado a condenar todos os entes indiscriminadamente. Deve, caso a caso, direcionar o cumprimento da obrigação de acordo com as regras constitucionais de descentralização e hierarquização do SUS (art. 198 da CF).
+P0538 Ressarcimento entre os entes O ente que suportar o ônus financeiro tem direito a ser ressarcido pelos demais. Cabe ao juiz determinar esse ressarcimento na própria decisão.
+P0539 Medicamentos sem registro na ANVISA — regra específica Ações que envolvam fornecimento de medicamentos sem registro na ANVISA devem ser propostas necessariamente em face da União (com remissão ao RE 657.718, Rel. Min. Alexandre de Moraes).
+P0541 Relação entre o Tema 1234 e o Tema 793 - o que o voto do Min. Gilmar Mendes esclarece - Páginas 92 e 132: [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15370982407&ext=.pdf]
+P0543 O ponto central: delimitação de matérias:
+P0544 O voto do Min. Gilmar Mendes no RE 1.366.243/SC (Tema 1234) trata especificamente da relação entre os dois temas e fixa uma linha divisória clara: [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15370982407&ext=.pdf]
+P0545 "esclareço que está excluída a presente matéria do tema 793 desta Corte"
+P0546 Ou seja, a matéria tratada no Tema 1234 — fornecimento de medicamentos pelo SUS (incorporados e não incorporados) — não se rege mais pelo Tema 793, mas sim pelo novo precedente firmado no Tema 1234.
+P0548 O que foi pactuado no Tema 1234 que afasta o Tema 793:
+P0549 O Tema 1234 resultou de três acordos interfederativos homologados pelo STF, firmados em governança colaborativa entre União, Estados e Municípios, abrangendo dois fluxos:
+P0550 Medicamentos incorporados ao SUS
+P0551 Medicamentos não incorporados ao SUS
+P0552 Por tratar de forma exaustiva os dois grandes grupos de medicamentos fornecidos pelo SUS, o Min. Gilmar Mendes concluiu que o Tema 1234 é mais claro e mais específico do que o Tema 793, e que, havendo continência entre os dois paradigmas, o Tema 1234 prevalece.
+P0553 A própria União, no pedido de homologação do acordo, requereu expressamente que a tese do Tema 1234 prevalecesse sobre a do Tema 793, para evitar dúvidas interpretativas sobre competência jurisdicional.
+P0555 O que não está no Tema 1234 (e, portanto, permanece no Tema 793 ou sem cobertura):
+P0556 O voto é explícito quanto ao que ficou de fora do Tema 1234:
+P0557 "produtos de interesse para saúde que não sejam caracterizados como medicamentos, tais como órteses, próteses e equipamentos médicos, bem como nos procedimentos terapêuticos, em regime domiciliar, ambulatorial e hospitalar, (...) não foram debatidos na Comissão Especial e, portanto, não são contemplados neste tema 1.234"
+P0559 Quadro prático da aplicação:
+P0560 Objeto da demanda
+P0561 Tema aplicável
+P0562 Medicamentos incorporados ao SUS
+P0563 Tema 1234 (afasta Tema 793)
+P0564 Medicamentos não incorporados ao SUS
+P0565 Tema 1234 (afasta Tema 793)
+P0566 Medicamentos sem registro na ANVISA
+P0567 RE 657.718 (regra específica)
+P0568 Órteses, próteses, equipamentos médicos
+P0569 Tema 793 (solidariedade geral)
+P0570 Procedimentos terapêuticos (domiciliar, ambulatorial, hospitalar)
+P0571 Tema 793 (solidariedade geral)
+P0576 Tema 500 - julgado em 22/05/2019:
+P0577 Do que se trata:
+P0578 O caso envolve um recurso extraordinário originário de Minas Gerais em que uma cidadã (Alcirene de Oliveira), representada pela Defensoria Pública do Estado, buscava obrigar o Estado de MG a fornecer um medicamento não registrado na ANVISA por meio de decisão judicial.
+P0579 A questão central debatida pelo STF foi: pode o Poder Judiciário obrigar o Estado a fornecer, gratuitamente, medicamentos que não possuem registro na ANVISA?
+P0580 O tema foi afetado pela sistemática da repercussão geral (Tema 500), vinculando todos os processos similares no país. [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15344900727&ext=.pdf]
+P0582 O que ficou definido (Tese Fixada): 
+P0583 O Plenário do STF, por maioria, definiu que o Estado não pode ser compelido a fornecer tais medicamentos como regra geral, estabelecendo os seguintes pontos:
+P0584 Medicamentos Experimentais: O Estado não pode ser obrigado a fornecer medicamentos experimentais (sem comprovação científica de eficácia e segurança ou em fase de testes).
+P0585 Regra Geral para Não Registrados: A ausência de registro na ANVISA impede, como regra, o fornecimento de medicamento por decisão judicial.
+P0586 Exceção (Mora da ANVISA): É possível a concessão judicial de medicamento sem registro sanitário apenas em casos de mora irrazoável da ANVISA em apreciar o pedido de registro (prazo superior ao previsto na Lei nº 13.411/2016).
+P0587 Requisitos Cumulativos para a Exceção: Para que a exceção acima seja aplicada, devem ser comprovados três requisitos simultâneos:
+P0588 Existência de pedido de registro do medicamento no Brasil (exceto para medicamentos órfãos destinados a doenças raras e ultrarraras);
+P0589 Existência de registro do medicamento em agências de regulação renomadas no exterior;
+P0590 Inexistência de substituto terapêutico com registro no Brasil.
+P0592 Competência Judicial: Todas as ações que busquem o fornecimento de medicamentos sem registro na ANVISA devem ser propostas, obrigatoriamente, em face da União.
+P0594 Pontos relevantes para a defesa do Estado:
+P0595 Medicamentos experimentais: vedação absoluta — nenhuma hipótese autoriza o Judiciário a compelir o Estado ao fornecimento. 
+P0596 Medicamentos sem registro, mas com eficácia comprovada: a regra ainda é a impossibilidade. A exceção (mora da ANVISA) é restrita e exige prova dos três requisitos de forma cumulativa.
+P0597 Polo passivo obrigatório: as ações nesse caso devem ser propostas contra a União na Justiça Federal.
+P0604 Tema 1161 - julgado em 21/06/2021:
+P0605 O que se trata:
+P0606 O caso concreto envolve demanda ajuizada em face do Estado de São Paulo para obrigá-lo a fornecer o medicamento "Hemp Oil Paste RSHO", à base de canabidiol, a um menor portador de encefalopatia crônica por citomegalovírus congênito com epilepsia intratável. O medicamento não possuía registro na ANVISA, mas havia autorização da agência para sua importação individual por pessoa física.
+P0607 Acórdão de mérito - Tema 1661 - RE 1.165.959 (julgado em 21/06/2021) [LINKS: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15348384226&ext=.pdf]
+P0608 Este é o acórdão principal, que fixou a tese de repercussão geral do Tema 1161. O STF, por unanimidade, negou provimento ao recurso extraordinário do Estado de São Paulo (mantendo a obrigação de fornecer o medicamento). Por maioria, fixou a seguinte tese:
+P0609 "Cabe ao Estado fornecer, em termos excepcionais, medicamento que, embora não possua registro na ANVISA, tem a sua importação autorizada pela agência de vigilância sanitária, desde que comprovada a incapacidade econômica do paciente, a imprescindibilidade clínica do tratamento, e a impossibilidade de substituição por outro similar constante das listas oficiais de dispensação de medicamentos e os protocolos de intervenção terapêutica do SUS."
+P0610 O ponto central da distinção feita pelo STF em relação ao Tema 500 (RE 657.718) foi o seguinte: no Tema 500, tratava-se de medicamentos sem registro e sem qualquer autorização da ANVISA; no Tema 1161, o medicamento, embora sem registro, tinha a importação expressamente autorizada pela agência reguladora em caráter excepcional (via RDC nº 17/2015). O STF entendeu que a proibição do Tema 500 não alcança hipóteses de fármacos autorizados, fiscalizados e regulamentados pela ANVISA, ainda que sem registro formal.
+P0611 Os requisitos cumulativos fixados para o fornecimento foram: (i) incapacidade econômica do paciente; (ii) imprescindibilidade clínica do tratamento; e (iii) impossibilidade de substituição por similar constante das listas e protocolos do SUS.
+P0612 Pontos Relevantes para a Defesa do Estado — Temas 500 e 1161
+P0613 I. COMPETÊNCIA 
+P0614 O Tema 1161/STF não superou ou revogou o Tema 500/STF, em especial no que diz respeito à necessidade de inclusão da União no polo passivo. É importante destacar que o Tema 1161 versa sobre o mérito do direito, estabelecendo as condições para que o Estado, em caráter excepcional, forneça medicamentos que, embora sem registro, tenham sua importação autorizada pela ANVISA. A tese fixada exige a comprovação da incapacidade econômica do paciente, a imprescindibilidade clínica do tratamento e a impossibilidade de substituição por alternativas terapêuticas disponíveis no SUS.
+P0615 Por outro lado, o Tema 500 do STF (RE 657.718) trata especificamente da competência, firmando o entendimento de que “as ações que demandem fornecimento de medicamentos sem registro na ANVISA deverão necessariamente ser propostas em face da União”. Isso atrai a competência da Justiça Federal, conforme o art. 109, I, da Constituição Federal.
+P0616 Importa destacar que a autorização sanitária e o registro sanitário na ANVISA são institutos jurídicos essencialmente distintos. O registro sanitário resulta de procedimento administrativo rigoroso, com análise aprofundada de segurança, eficácia e qualidade do produto. A autorização, por sua vez, é ato administrativo precário, de natureza excepcional e de alcance subjetivo restrito, não submetida ao mesmo escrutínio técnico-regulatório. A equiparação entre ambos, desvirtua o sistema de vigilância sanitária.
+P0621 Tema 1313 do STJ:
+P0622 O que se trata:
+P0623 O Tema 1313 do STJ estabeleceu que, em ações de saúde contra o Poder Público, os honorários advocatícios devem ser fixados por apreciação equitativa (art. 85, §8º, do CPC), e não com base no valor da causa ou condenação. [LINKS: https://scon.stj.jus.br/SCON/jurisprudencia/toc.jsp?O=JT&b=ACOR&livre=202403227165.REG.%20E%2016/06/2025.FONT.]
+P0624 Tese Fixada: A fixação de honorários por equidade é a regra nas demandas de saúde contra o Estado (SUS), por envolverem direitos existenciais de valor inestimável.
+P0628 ANDAMENTO PROCESSUAL- MINUTA 
+P0630 Qual o primeiro passo antes de iniciar uma minuta?
+P0631 Dentro da área de medicamentos, elaboramos minutas referentes a medicamentos fornecidos fora e dentro do SUS, bem como a defesa nos casos em que houver pedidos cumulados envolvendo outros procedimentos e produtos. Para tanto, neste capítulo serão abordados os cuidados necessários na análise do processo e na elaboração da minuta.
+P0632 Ao elaborar uma minuta, verifique sempre o andamento processual e os documentos anexados aos autos. É de extrema importância que se leia e analise o processo judicial por completo, sobretudo para quem está iniciando no setor, pois, com o tempo, adquire-se a maturidade necessária para realizar uma leitura mais ágil e segura.
+P0633 Não se deve negligenciar a leitura dos autos: os documentos juntados ao processo podem auxiliar significativamente no momento de minutar. Da mesma forma, é indispensável atenção ao andamento processual e, especialmente, ao conteúdo das decisões — não apenas ao dispositivo, mas também à sua fundamentação. Ler somente o dispositivo é insuficiente; ignorá-lo por completo, então, é inadmissível.
+P0634 Na rotina agitada do setor, há o risco de o assessor identificar a pendência, elaborar a minuta e, por não ter lido a decisão, produzir uma peça desnecessária ou equivocada. Já ocorreram casos em que intimados da decisão que negou provimento ao agravo de instrumento da parte autora, foi criada uma pendência para análise, e o assessor, sem ler a decisão nem o processo, acabou elaborando uma minuta de agravo de interno ou de contrarrazões — peças completamente descabidas diante do teor daquela decisão.
+P0637 Tabelas - Tópicos - Modelos 
+P0638 Tópicos customizados:
+P0639 Para a elaboração da defesa, utilizamos tópicos objetivos sobre cada medicamento, organizados conforme o PCDT. Esses tópicos são desenvolvidos pela equipe de “fora do fluxo”, que já conta com mais de 100 modelos catalogados. 
+P0640 Caso o minutador identifique a existência de vários processos relacionados a um determinado medicamento e ainda não haja um tópico objetivo correspondente, deverá comunicar a equipe de fora do fluxo.
+P0642 A título de exemplo, para o rituximabe para pênfigo vulgar, a defesa de mérito já se encontra previamente elaborada. Nela, expõe-se que o medicamento está fora do SUS e, com base em documentos técnicos, fundamenta-se a defesa, demonstrando as razões pelas quais o seu fornecimento seria desfavorável à parte autora.
+P0643 Essa planilha está disponível no nosso site: [LINKS: https://sites.google.com/pge.mt.gov.br/pgemtsaude/in%C3%ADcio]
+P0646 Planilha: [LINKS: https://docs.google.com/spreadsheets/d/1B6Pfg7Po485oQU2IEfdQnJLtTf__7eFeLE6EZ33RORs/edit?pli=1&gid=234695006#gid=234695006]
+P0649 Tópicos e modelos de peças:
+P0650 Os nossos tópicos e modelos estão disponíveis em dois locais: no Sistema de Processos Automatizados - SPA e na pasta online de medicamentos, acessível em nosso site. [LINKS: https://drive.google.com/drive/folders/1n7rFiB7m0W3kVQDrNbPn6QidJpAoJi3s]
+P0651   
+P0655 SPA:
+P0658 Drive - pasta online:
+P0665 O que se deve fazer e saber antes de iniciar a elaboração da minuta?  
+P0666 Destaca-se, inicialmente, que é comum a parte autora pleitear mais de um medicamento em uma mesma demanda. 
+P0667 Nesses casos, pode haver a combinação de medicamentos disponibilizados pelo SUS (básico, 1A, estratégico, 1B ou 2) com outros não incorporados ao sistema, todos requeridos na mesma peça. Também é possível que sejam pleiteados apenas um ou mais medicamentos fora do SUS, ou ainda diversos medicamentos já contemplados pelo SUS.
+P0668 Diante dessas hipóteses, é necessário utilizar, em uma única peça, fundamentos distintos para cada medicamento requerido. 
+P0669 Essa situação, contudo, não será aprofundada neste momento. Caso se depare com um caso assim e tenha dúvidas sobre como proceder, recomenda-se buscar auxílio de alguém com mais experiência na elaboração de minutas.
+P0671 CONTESTAÇÃO:
+P0672 Antes de iniciar a minuta, é imprescindível que o minutador leia os modelos/tópicos da peça, a fim de compreender a razão de ser de cada tópico e as suas respectivas especificidades.
+P0673 Se a parte é indígina, a competência é da Justiça Federal  e responsabilidade da União Federal. Há um tópico específico para ser usado em preliminar.  [LINKS: https://docs.google.com/document/d/128LeApdNakqt-DIeUGicmXawa8Wk6ODX/edit#heading=h.ft9yzdx8f23d]
+P0674 É importante verificar o CPF da parte autora no site da receita federal, para certificar se parte está com o CPF ativo. Há um tópico para utilizar em caso de falecimento.  [LINKS: https://docs.google.com/document/d/128LeApdNakqt-DIeUGicmXawa8Wk6ODX/edit#heading=h.ihv636]
+P0675 Além disso, há no site diversos tópicos de preliminares que podem ser utilizados no caso concreto, assim como no mérito. Portanto, antes de iniciar a elaboração da minuta, recomenda-se a leitura desses documentos. 
+P0676 Essa orientação se aplica a todos os modelos de peças, como contestação, contrarrazões, apelação ou recurso inominado, agravo, embargos e minutas simples, entre outros.
+P0679 Verificações obrigatórias:
+P0680 Identificar os medicamentos pleiteados (se é básico, 1A, 1B, 2, estratégico e/ou fora do SUS).
+P0681 Identificar se o processo está no Juízo competente (Justiça Estadual, Federal, Juizado Especial).
+P0682 Para fins de verificação da competência jurisdicional, caso o processo tramite perante a Justiça Estadual e o medicamento pleiteado seja de alto custo, o minutador deverá calcular o valor do tratamento anual com base na CMED com alíquota zero. Nos termos do Tema 1.234 do STF, quando o custo anual do tratamento for superior a 210 (duzentos e dez) salários mínimos, a competência será da Justiça Federal, devendo tal preliminar constar da peça.
+P0684 Ressalte-se que, tratando-se de medicamento de baixo custo, e o valor atribuído à causa supere o teto de competência dos Juizados Especiais e o feito tramite perante a Justiça Comum, impõe-se a verificação da correta fixação do valor da causa, a fim de aferir se o montante atribuído é adequado ou se, em verdade, o processo deveria tramitar perante o Juizado Especial competente. Caso seja identificado que o processo é de competência da JEC, deve-se utilizar o tópico preliminar devido.
+P0686 Verificar se há litispendência.
+P0687 Verificar se há pedido genérico (ex:medicamentos, procedimentos e tudo o que for necessário).
+P0688 Verificar se há pedido de danos morais.
+P0689 Verificar se há pedido de ressarcimento de gasto privado.
+P0690 Verificar se a pessoa é idosa ou criança - caso não seja - pedir para o processo ir para a 1ª vara de VG (se for pertinente). 
+P0691 Se a pessoa for idosa e o processo estiver na justiça comum, utilizar tópico de idoso no juizado (se for pertinente). 
+P0692 Verificar se a pessoa reside e faz tratamento em MT.
+P0693 Verificar se há pedido/negativa administrativo Estadual.
+P0694 Analisar detidamente os documentos juntados na inicial.
+P0695 A análise documental dos autos, por vezes, permite identificar se a parte autora é beneficiária de plano de saúde privado. Caso não seja possível tal identificação, recomenda-se a consulta ao site da Unimed ou ao sistema PJE mediante busca pelo CPF da parte, a fim de verificar, respectivamente, se há vínculo ativo com aquela operadora e se existem processos judiciais movidos pela parte em face de alguma operadora de plano de saúde. [LINKS: https://www.unimed.coop.br/site/web/cuiaba/guia-medico#/]
+P0696  
+P0697 Sempre verificar na planilha de tópicos objetivos se já há tópico objetivo pronto.  [LINKS: https://docs.google.com/spreadsheets/d/1B6Pfg7Po485oQU2IEfdQnJLtTf__7eFeLE6EZ33RORs/edit?gid=234695006#gid=234695006]
+P0698 Analisar detalhadamente o parecer do NATJus constante nos autos do processo.
+P0699 Caso não haja manifestação do NATjus e exista decisão deferindo a tutela de urgência, deve-se inserir, em preliminar, tópico arguindo a nulidade da decisão. [LINKS: https://docs.google.com/document/d/1Hoj2BNPMvN1CSv8k1spo67s1GPr_gfT5/edit#heading=h.p62eiqh0anaa]
+P0700 Por outro lado, se a decisão liminar indeferir a tutela de urgência, deve-se incluir, no mérito, tópico referente à ausência de manifestação técnica. [LINKS: https://docs.google.com/document/d/14m09FXZ9gSe8CkIRuAIRco6mXRbUNoQH/edit#heading=h.tlhusznwvr51]
+P0701 Caso se trate de outra fase processual, como a sentença, e seja identificada a ausência de nota técnica, deverá ser inserida no recurso a preliminar arguindo a nulidade. [LINKS: https://docs.google.com/document/d/1Hoj2BNPMvN1CSv8k1spo67s1GPr_gfT5/edit#heading=h.p62eiqh0anaa]
+P0702 Caso não haja parecer do NAT disponível no processo e não exista tópico objetivo pronto, deve-se buscar parecer emprestado no site do E-NATJus, conforme orientações descritas no capítulo específico sobre o uso do Sistema. Além disso, é possível verificar no site do Ministério da Saúde se há Protocolo Clínico e Diretrizes Terapêuticas para o tratamento da patologia no SUS.
+P0704 Quando não houver tópico "Objetivo" no documento, como proceder para fazer a defesa de um medicamento fora do SUS?
+P0705 Há um tópico no mérito que deve ser mantido quando não houver tópico objetivo sobre o medicamento, veja-se:
+P0708 Nesse caso, deve ser preenchido o campo em vermelho com o nome do medicamento e a patologia da parte autora, exemplo:
+P0712 Após, no decorrer do tópico há um espaço para ser preenchido/alterado de acordo com o seu caso concreto:
+P0716 Veja-se o exemplo de como pode ser preenchido: 
+P0721 Além da Nota Técnica, outros documentos podem ser utilizados para embasar a defesa, como o PCDT do Ministério da Saúde, pareceres da CONITEC e documentos da SES juntados aos autos.
+P0724 O que se deve analisar na Nota Técnica?
+P0726 A Nota Técnica deve ser utilizada como fundamento na defesa processual. Para tanto, é necessário citá-la na manifestação (escrever o que é importante), capturar a tela, sublinhar o trecho importante e juntá-la aos autos. Para realizar a captura de tela, basta pressionar as teclas: Shift + Windows + S, exemplo:
+P0729  
+P0730 1º certifique-se que a nota técnica é sobre o seu processo.
+P0732 2º verifique o CID/patologia do paciente/autor, os meios confirmatórios do seu diagnóstico e a descrição do medicamento:
+P0735 Caso não tenha meios confirmatórios, deve-se utilizar essa informação em nossa defesa, inserindo o tópico de: laudo médico genérico e inexistência de exames. [LINKS: https://docs.google.com/document/d/16ZyWhCuFpXFZdBVIXUUCwG9wTw5IDHzJ/edit#heading=h.mwivu5mphla]
+P0736 Certifique-se de que o medicamento possui registro na ANVISA, pois essa verificação é fundamental para a adequada formulação da defesa.
+P0738 3º Verificar se a indicação está em conformidade com o aprovado no registro. Se a resposta for "não", significa que o medicamento é off label em relação à bula, ou seja, não possui indicação aprovada no registro.
+P0739 Verificar se o medicamento está incorporado ao SUS e, em caso positivo, se seu fornecimento está previsto no Protocolo Clínico e Diretrizes Terapêuticas (PCDT) do Ministério da Saúde para a condição clínica do demandante. Caso o medicamento esteja incorporado ao SUS, mas sua indicação não contemple o quadro clínico apresentado, considera-se que o fármaco está fora do SUS para o caso concreto
+P0740 Verificar se o medicamento é oncológico:
+P0744 4º Verificar a existência de tecnologias disponíveis no SUS para o tratamento da patologia em questão, uma vez que o Sistema oferece alternativas terapêuticas que podem ser utilizadas para a mesma indicação.
+P0745 Nesse sentido, o Tema 6 da Repercussão Geral do STF exige que a parte demonstre a impossibilidade de substituição do medicamento pleiteado por outro constante das listas do SUS ou dos Protocolos Clínicos e Diretrizes Terapêuticas vigentes:
+P0749 5º Verificar se o medicamento pleiteado foi avaliado pela CONITEC para a situação clínica da parte autora. 
+P0751 Como o NAT pode conter equívocos ou omissões, recomenda-se consultar diretamente o sítio eletrônico da CONITEC, independentemente do teor do parecer técnico. 
+P0752 Caso o medicamento tenha sido expressamente não recomendado pela CONITEC e não haja tópico específico objetivo já elaborado sobre o fármaco, deve-se incluir no mérito o tópico de contrariedade à recomendação da CONITEC. [LINKS: https://docs.google.com/document/d/1kDM7qrHjAj-po4jCY-GOrINvl9_w70xV9p-6aVVB3kw/edit?tab=t.0]
+P0757 6º Analisar a Conclusão - é importante analisar cada item da conclusão para a nossa defesa é importante, sempre há algo favorável para utilizarmos na Defesa:
+P0765 Importa destacar que, a depender do caso concreto, a tarefa de contestação pode ensejar a geração de peças complementares, tais como embargos de declaração, agravo de instrumento ou reclamação constitucional.
+P0766 Em se tratando de processo em trâmite perante a Justiça Estadual, quando a defesa fundar-se em incompetência absoluta (Temas 500 ou 210 do STF), e a decisão interlocutória não declinar a competência para a Justiça Federal, deverão ser opostos Embargos de Declaração, caso ainda esteja em curso o respectivo prazo. Não havendo prazo para embargos, caberá a interposição de Agravo de Instrumento. Há modelos disponíveis para ambas as hipóteses. Os casos de reclamação constitucional serão tratados em um capítulo específico. 
+P0767 Da mesma forma, caso seja deferida tutela de urgência, caberá a oposição de Embargos de Declaração ou a interposição de Agravo de Instrumento.
+P0768 Por fim, outras manifestações podem se mostrar necessárias a depender das peculiaridades do caso — como chamamento do feito à ordem —, o que poderá ser analisado em conjunto com a correção da peça.
+P0770 EMBARGOS DE DECLARAÇÃO:
+P0771 Em matéria de medicamentos, há diversos modelos de embargos de declaração disponíveis, os quais podem ser utilizados ou adaptados conforme as peculiaridades de cada caso.
+P0772 Em face de Decisão Interlocutória cabe nas seguintes hipóteses: 
+P0773 Omissão ou contradição sobre a aplicação do tema 6, 1234 ou 500 do STF;
+P0774 Omissão ou contradição sobre competência - medicamento 1A, estratégico;
+P0775 Contradição sobre desmembramento - foro Federal, 1A ou estratégico;
+P0776 Omissão - petição inicial pleiteia apenas medicamento básico.
+P0777 Omissão sobre a CONITEC.
+P0779 Em face de Sentença:
+P0780 Omissão ou contradição sobre a aplicação do tema 6, 1234 ou 500 do STF;
+P0781 Omissão - nulidade de sentença por ausência de NATJUS
+P0782 Omissão - honorários - equidade - Tema 1313 do STJ;
+P0783 Omissão ou contradição sobre competência - medicamento 1A, estratégico;
+P0784 Omissão - petição inicial pleiteia apenas medicamento básico.
+P0785 Omissão sobre a CONITEC.
+P0787 Importante: nas hipóteses de sentença, é necessário analisar o processo e consultar a correção a fim de verificar qual medida recursal será mais adequada ao caso — embargos de declaração ou apelação direta.
+P0788 Em face de Decisão Monocrática:
+P0789 Omissão ou contradição - dialeticidade - supressão de instância;
+P0790 Omissão ou contradição sobre a aplicação do tema 6, 1234 ou 500 do STF;
+P0791 Omissão ou contradição sobre competência - medicamento 1A, estratégico;
+P0792 Omissão - honorários - equidade - Tema 1313 do STJ;
+P0793 Omissão IRDR 85560.
+P0795 Importante: analisar o caso concreto e verificar se há outras hipóteses ou demais assuntos. 
+P0797 Em face de Acórdão:
+P0798 Omissão ou contradição sobre a aplicação do tema 6, 1234 ou 500 do STF;
+P0799 Omissão ou contradição sobre competência - medicamento 1A, estratégico.
+P0801 Por fim, em caso de dúvida quanto à necessidade de oposição de embargos ou ao modelo a ser utilizado, recomenda-se consultar a equipe de correção.
+P0805 AGRAVO DE INSTRUMENTO:
+P0806 O agravo de instrumento deve ser interposto contra decisão interlocutória que defira tutela provisória de urgência ou que a indefira, - nos casos que envolvam incompetência — por exemplo, quando o processo tramita na Justiça Estadual, mas a competência é da Justiça Federal —, desde que não sejam cabíveis embargos de declaração ou que seja estrategicamente mais adequado recorrer diretamente.
+P0807  Importante:
+P0808 verificar se a decisão é genérica — por exemplo, quando defere o medicamento e “demais procedimentos ou tratamentos necessários”.
+P0809 se houve fixação de multa.
+P0810 se a tutela foi direcionada ao Estado.
+P0811 Além disso, o agravo também é cabível:
+P0812 em decisões interlocutórias na fase de cumprimento de sentença, como nos casos em que o juízo indefere impugnação que pleiteia a observância da tabela CMED/PMVG;
+P0813 quando se discute sentença genérica ou pedido diverso do que foi efetivamente deferido.
+P0814  
+P0815 sempre verifique se é uma decisão interlocutória ou terminativa. 
+P0816 Esses são os casos mais recorrentes no setor; contudo, diante de decisão interlocutória diversa, devem ser verificadas as hipóteses de cabimento previstas no art. 1.015 do CPC. 
+P0817 Há diversos modelos disponíveis para cada situação; por isso, ao interpor agravo, é essencial verificar se está sendo utilizado o modelo correto, evitando confusões que possam prejudicar a correção. 
+P0818 Caso seja necessário combinar dois ou mais modelos, certifique-se de que os tópicos selecionados são pertinentes ao caso concreto e estão devidamente ajustados.
+P0819 Além disso, na ausência de modelos completos, há diversos tópicos prontos que podem ser utilizados na elaboração do agravo. Se for algo muito específico, fale com o pessoal do Fora do Fluxo.
+P0820 Lembre-se SEMPRE, quando necessário, de adequar o relatório da minuta ao caso concreto.
+P0821 É necessário ler integralmente a fundamentação da decisão, e não apenas o dispositivo, a fim de garantir a correta utilização dos tópicos e a adequada elaboração do relatório.
+P0823 Modelos no SPA e Drive: [LINKS: https://spa.pge.mt.gov.br/manage_documents | https://drive.google.com/drive/folders/10SPPjn0YWrpJ9gSYXSGKkkTZltOHXN5N]
+P0827 OBS: ao interpor agravo em processo que tramita sob sigilo, deve-se juntar aos autos, na minuta do recurso, a cópia integral do processo originário. 
+P0829 CONTRARRAZÕES:
+P0830 Nas contrarrazões de Agravo de Instrumento, deve-se analisar tanto o processo em segundo grau quanto o de primeiro grau. Neste, é importante verificar os argumentos da contestação e os documentos constantes nos autos, a fim de identificar elementos que possam subsidiar a defesa no segundo grau.
+P0831 Além disso, não se deve limitar à leitura dos pedidos do agravo, sendo essencial examinar também os tópicos, pois podem conter pontos específicos que demandam impugnação.
+P0832 Observação: nos casos que envolvem canabidiol, a parte pode invocar a Lei Estadual nº 11.883/2022; nessas situações, deve-se utilizar o tópico específico para sua devida impugnação. [LINKS: https://docs.google.com/document/d/1IOG0ldrgBCAVilQVjcXe14Rd8Pw37g0a/edit]
+P0834 Nas contrarrazões de Recurso Inominado/Apelação, deve-se analisar o processo de forma integral, verificando se os argumentos da contestação — se atualizados — são úteis para a elaboração da minuta, bem como realizar busca patrimonial. A análise para as contrarrazões deve ser conduzida como se fosse uma contestação, garantindo coerência e completude. 
+P0835 Há, no SPA e no Drive, diversos modelos disponíveis sobre variados temas, incluindo agravo de instrumento, apelação/inominado, agravo interno e embargos, bem como modelos específicos, como contra recurso do Município, Tema 6, 1234 e 500, medicamento 1A estratégico, tema 1313 STJ - honorários, entre outros.
+P0836 Caso não encontre modelo disponível ou se trate de situação atípica, informe a equipe do “fora do fluxo” e/ou solicite auxílio.
+P0838 APELAÇÃO:
+P0839 No recurso inominado/apelação, devem ser adotados os mesmos cuidados de análise processual, utilizando, quando cabível, os tópicos da contestação.
+P0840 Nessa análise, deve-se verificar:
+P0841 se o processo possui NATJUS;
+P0842 verificar se a pessoa reside e faz tratamento em MT;
+P0843 se a parte possui plano de saúde;
+P0844 se o medicamento é básico ou federal (1A, estratégico, canabidiol ou sem registro na ANVISA, para se for o caso, suscitar incompetência e nulidade de sentença);
+P0845 se o medicamento é contra CONITEC;
+P0846 se a sentença foi genérica;
+P0847 se houve julgamento ultra petita;
+P0848 se houve cerceamento de defesa;
+P0849 se o processo deveria estar no juizado especial;
+P0850 se há tópico objetivo pronto do medicamento;
+P0851 se os honorários estão fixados em equidade.
+P0852 Deve-se recorrer da sentença, especialmente quando se identificar o não cumprimento dos requisitos cumulativos do Tema 6 — envolvendo medicamentos fora do SUS — ou em casos de incompetência do juízo, como quando o processo deveria tramitar no Juizado ou na Justiça Federal (1ª linha/estratégico).
+P0854 Quando não recorrer da sentença?
+P0855 Quando se tratar de medicamento básico, a sentença costuma deferir o pedido e determinar o fornecimento solidário pelo Estado e pelo Município. Nessa hipótese, devem ser opostos embargos para sustentar que a responsabilidade pelo fornecimento é do Município, devendo a obrigação ser a ele direcionada prioritariamente (a modelo de embargos pronto). Caso os embargos não sejam acolhidos, não há necessidade de interposição de apelação;
+P0856 Quando o medicamento é 1B ou 2 e a parte está dentro no PCDT.
+P0857 Medicamento FORA DO SUS, mas de baixo custo e a sentença direcionou o cumprimento para o município (não é contraindicado pela CONITEC).
+P0858 Medicamento FORA DO SUS, mas de baixo custo, parte autora não tem bens relevantes, não tem plano de saúde, medicamento não é contraindicado pela CONITEC, a parte autora é idosa/criança (orientação do Dr Molina).
+P0859 No juizado especial, medicamento de baixo custo, a parte autora não tem bens e a sentença abordou o Tema 6 (não é contraindicado pela CONITEC) e não compensa recorrer de honorários.
+P0860 O juiz entendeu que não estão preenchidos os requisitos dos Temas 6 e 1234 e extinguiu o processo sem resolução do mérito (definido em reunião do dia 03/10/2025): 
+P0861 1) se for falta de requerimento, apenas encerrar 
+P0862 2) se for pelos outros motivos, apelar para que ocorra o julgamento pela improcedência somente se não houver nenhuma condenação do Estado aos ônus sucumbenciais na 1ª instância.
+P0864 Pedido de efeito suspensivo à Apelação:
+P0865 Ao apelar, deve-se também emitir a peça de pedido de efeito suspensivo à Apelação. O modelo encontra-se disponível no SPA na pasta de Petições Diversas.  
+P0867 Critérios pedir o efeito suspensivo:
+P0868 1. Tratamento anual com valor superior a R$ 150.000,00;
+P0869 2. Medicamentos + terapias;
+P0870 3. Medicamentos + home care;
+P0871 4. Canabidiol;
+P0872 5. Medicamento sem registro na ANVISA.
+P0873 6. Medicamento contra CONITEC + valor de tratamento anual superior a R$ 50.000,00
+P0874 6.1 Caso a ação envolva medicamento contra a CONITEC + medicamento fora do SUS, os valores devem ser somados. Se o total ultrapassar R$ 50.000,00, deverá ser feito o pedido de efeito suspensivo;
+P0875 7. Medicamentos de compra centralizada;
+P0876 8. Medicamentos 1A ou estratégico;
+P0877 9. Medicamento com valor superior a 210 salários mínimos.
+P0879 Deve-se anexar o processo.
+P0880 Importante: quando o processo tramita no Juizado, não se deve formular pedido de efeito suspensivo à apelação.
+P0885 AGRAVO INTERNO:
+P0886 O Agravo Interno é o recurso utilizado contra decisões monocráticas (decisões individuais proferidas por relator). O objetivo é submeter a decisão ao órgão colegiado (turma, câmara) para reexame. 
+P0887 Quando interpõe Agravo Interno:
+P0888 Contra decisão que indefere o efeito suspensivo do agravo de instrumento — hipótese em que não há prazo aberto para embargos de declaração —, com o objetivo de levar ao colegiado a discussão sobre a incompetência do juízo de origem (como nos casos envolvendo canabidiol, 1A ou estratégico).
+P0890 Contra decisão monocrática que nega provimento ao agravo de instrumento ou Apelação nas seguintes situações:
+P0891 Quando a parte não preenche os requisitos cumulativos do Tema 6 do STF.
+P0892 Quando, além de não preencher os requisitos cumulativos do Tema 6, há fundamento adicional a ser levado ao colegiado relativo à incompetência do juízo de origem.
+P0894 O SPA conta com três modelos de Agravo Interno. Nessa minuta não há necessidade de reprodução integral dos tópicos do agravo de instrumento ou da apelação — não é necessário copiar e colar todo o conteúdo. A minuta deve ser objetiva, contemplando apenas as questões essenciais que se pretende submeter à apreciação do colegiado.
+P0897 IMPUGNAÇÃO AO CUMPRIMENTO DE SENTENÇA:
+P0898 Antes de iniciar a elaboração da peça processual, é imprescindível proceder a uma análise criteriosa dos elementos do caso, uma vez que diversos aspectos devem ser cuidadosamente verificados para garantir a consistência e a efetividade da manifestação.
+P0899 O que deve analisar - cumprimento definitivo de sentença:
+P0901 Verificar se não há excesso execução e violação aos limites objetivos da coisa julgada. Analisar se o cumprimento de sentença não extrapola o que foi efetivamente decidido. Isso ocorre, por exemplo, quando a sentença defere de forma genérica determinado medicamento — como o Dimesilato de Lisdexanfetamina — e outros tratamentos, procedimentos ou medicamentos que se fizerem necessários, mas a parte, na fase de cumprimento, pleiteia itens que não guardam relação com o objeto originalmente decidido. Da mesma forma, configura excesso de execução a hipótese em que, ainda que a sentença não seja genérica, a parte busca o fornecimento de medicamento ou tratamento diverso daquele expressamente deferido. Em ambos os casos, há violação aos limites objetivos da coisa julgada, devendo ser impugnada a execução nesse ponto.
+P0902 Verificar se há laudo médico e receituário médico atualizado.
+P0903 Verificar se o orçamento está com o valor superior ao constante na tabela CMED PMVG.
+P0904  
+P0905 O que deve analisar - cumprimento provisório de sentença:
+P0907 Verificar o processo de origem para identificar se a PGE interpôs recurso e, em caso positivo, se este foi provido.
+P0908 No processo de origem, é necessário averiguar se a obrigação já foi cumprida naqueles autos — pois pode ocorrer de a parte ter iniciado um cumprimento provisório em autos apartados quando, na realidade, já houve cumprimento recente no processo principal ou a SES informou a disponibilidade do medicamento.
+P0910 O que deve analisar - cumprimento provisório de Decisão Liminar:
+P0912 Verificar o processo de origem para identificar o andamento processual — se já houve sentença ou se ocorreu algum andamento relevante que possa ser utilizado na defesa do cumprimento da decisão liminar nos autos apartados. Por exemplo: tratando-se de canabidiol, caso o processo tramite na Justiça Estadual e o juízo estadual tenha declinado a competência para a Justiça Federal.
+P0913 No processo de origem, é necessário averiguar se a obrigação já foi cumprida naqueles autos — pois pode ocorrer de a parte ter iniciado um cumprimento provisório em autos apartados quando, na realidade, já houve cumprimento recente no processo principal ou a SES informou a disponibilidade do medicamento.
+P0915 Informações Gerais sobre como minutar a peça de impugnação:
+P0916 Se não há laudo/receituário atualizado, deve-se inserir tópico falando sobre a necessidade de renovação periódica. [LINKS: https://docs.google.com/document/d/16ZyWhCuFpXFZdBVIXUUCwG9wTw5IDHzJ/edit#heading=h.m3743wyxdk8n]
+P0917 Se o medicamento estiver com o valor superior ao constante na tabela CMED PMVG, deve-se impugnar o valor com base na alíquota de 17% (valor do ICMS do Estado de MT). demonstrando a diferença. 
+P0919 Procura-se na tabela CMED o nome do princípio ativo do medicamento e utiliza-se o menor valor encontrado, veja-se o exemplo abaixo:
+P0921  
+P0922 Dentro da tabela CMED, há diversas marcas e modelos disponíveis. No exemplo acima, utilizei o atalho CTRL+F para pesquisar pelo nome do princípio ativo "Rituximabe" e, entre os resultados encontrados, identifiquei que o "Ruxience" é a marca com o menor valor.
+P0924 Vale destacar que, embora o exemplo tenha utilizado a tabela CMED em formato PDF, também é possível realizar essa consulta por meio da tabela em tempo real, conforme mencionado nos tópicos anteriores.
+P0926 Verificar se houve decisão fixando multa.
+P0927 Verificar se a obrigação foi de fato direcionada ao Estado primariamente.
+P0928 Verificar se o medicamento é de responsabilidade do Estado (exemplo: medicamento básico, pedir o direcionamento primário ao Município). 
+P0930 Hipóteses de dispensa de impugnar o cumprimento de sentença:
+P0932 Tratamento de até 20 mil reais anual com base no valor do orçamento privado trazido pela parte autora - nesse caso, o pedido deve estar de acordo com a sentença e o laudo médico deve estar atualizado: não é necessário consultar a CMED e ou impugnar alegando valor superior a CMED (definido na reunião de 07/04/2025).
+P0933 Pedido de acordo com a sentença, laudo médico atualizado e a parte autora não possui bens que foram adquiridos após o trânsito em julgado (definido na reunião de 07/04/2025)
+P0934 Pedido de acordo com a sentença, já houve o bloqueio e a única alegação seria laudo médico desatualizado/valor superior acima da CMED: apenas encerrar (orientação do Dr. Molina).
+P0936 Por fim, há três modelos disponíveis no SPA que podem ser utilizados conforme o caso concreto.
+P0939 IMPUGNAÇÃO DE PERÍCIA JUDICIAL:
+P0940 Alguns casos envolvem intimação para manifestação sobre perícia judicial. Nessas situações, é necessário analisar o laudo pericial e verificar a existência de pontos passíveis de impugnação, tendo como fundamento os Temas 1234, 6 e 500 do STF.
+P0941 Para auxiliar nessa tarefa, a inteligência artificial pode ser utilizada tanto na interpretação do documento pericial quanto na elaboração da peça de impugnação.
+P0942 Contudo, é imprescindível não se limitar ao uso da IA: leia atentamente todo o processo e verifique se existem elementos adicionais que possam ser analisados em conjunto com o laudo, bem como argumentos que fortaleçam a peça a ser elaborada.
+P0944 PRODUÇÃO DE PROVAS:
+P0945 Quando houver intimação para manifestar sobre as provas que se pretende produzir, deve-se verificar:
+P0946 Se há Nota Técnica do NATJus nos autos do processo - se não houver, deve-se pedir a emissão.
+P0947 Havendo Nota Técnica, deve-se pedir perícia.
+P0948 Como regra geral, a perícia deve ser requerida nos casos em que o valor do tratamento anual for superior a R$ 50.000,00 (cinquenta mil reais). Abaixo desse valor, a perícia também será cabível nas seguintes hipóteses: 
+P0949 (1) medicamentos associados a terapias; 
+P0950 (2) medicamentos associados a home care; 
+P0951 (3) canabidiol; 
+P0952 (4) medicamento ou produto sem registro na ANVISA; e 
+P0953 (5) canetas emagrecedoras.
+P0955 Há disponíveis no SPA, na parte de “petições diversas”, dois modelos de requerimento de produção de provas, correspondentes às hipóteses acima mencionadas.
+P0958 PETIÇÃO DIVERSAS:
+P0959 Há várias manifestações possíveis durante o andamento processual, sendo que as mais utilizadas pelo setor estão disponíveis no SPA em "petições diversas".
+P0960 Além disso, quando necessário, é possível chamar o feito à ordem — recurso utilizado no subsetor de medicamentos para questionar práticas que contrariam a ordem legal estabelecida pelos Temas 1234, 6 e 500 do STF.
+P0962 RECLAMAÇÃO CONSTITUCIONAL:
+P0963 A reclamação constitucional é uma ação autônoma e instrumento processual excepcional para preservar a competência ou garantir a autoridade das decisões do STF e STJ, bem como súmulas vinculantes.
+P0964 Principais Características e Cabimento:
+P0965 Finalidade: Proteger a competência do tribunal ou a autoridade de suas decisões.
+P0966 Hipóteses:
+P0967 Preservar a competência do tribunal.
+P0968 Garantir a autoridade das decisões do tribunal.
+P0969 Garantir a observância de súmula vinculante ou decisão em controle concentrado de constitucionalidade (STF)
+P0970 Garantir a observância de acórdão em IRDR (Incidente de Resolução de Demandas Repetitivas) ou IAC (Incidente de Assunção de Competência).
+P0971 Não é Recurso: Não possui efeito suspensivo automático e não substitui recursos ordinários.
+P0972 Em nosso subsetor, fazemos a Reclamação contra decisões que não respeitam os termos dos Temas 1234, 6 e 500 e Súmulas Vinculantes 60 e 61 do STF.
+P0973 Quando reclamar:
+P0975 Contra decisões que mantêm o processo na Justiça Estadual quando, nos termos do Tema 1234, a competência é da Justiça Federal — situação que ocorre quando o valor de alçada é superior a 210 salários mínimos e o medicamento é classificado como 1A ou estratégico.
+P0976 Contra decisões que mantêm o processo na Justiça Estadual quando, nos termos do Tema 500, a competência é da Justiça Federal — hipótese aplicável aos casos envolvendo canabidiol ou medicamento sem registro na ANVISA.
+P0977 Contra decisões que deferem medicamento fora do SUS sem que a parte preencha os requisitos cumulativos fixados no Tema 6, ou quando o juízo os analisa de forma superficial e não aplica devidamente o tema (abaixo serão descritos os critérios para esse caso).  
+P0978 Contra decisões que deferem medicamento contra/rejeitado pela CONITEC. 
+P0979 Contra decisões em processos na fase de cumprimento de sentença que não aplicam o valor da Tabela CMED/PMVG nos bloqueios destinados ao cumprimento da obrigação (abaixo serão descritos os critérios para esse caso).  
+P0995 Critérios para fazer a reclamação:
+P0996 Quando a tutela de urgência é deferida
+P1000 Em processo que tramita na Justiça Estadual, mas a competência é da Justiça Federal em razão de o valor da causa ser superior a 210 salários mínimos:
+P1002 Fazer embargos de declaração.
+P1003 Se o embargos não for acolhido, deve-se: fazer a reclamação + agravo de instrumento. Falar sobre a incompetência (Tema 1234 STF) e não cumprimento cumulativos dos requisitos do Tema 6 do STF.
+P1005 Caso não tenha sido interposta a reclamação — tendo sido manejado apenas o agravo de instrumento —, e a decisão monocrática negar-lhe provimento, mantendo a competência na Justiça Estadual, deverá ser apresentada reclamação, acompanhada de agravo interno. Por outro lado, se o agravo de instrumento já foi interposto e a ele foi negado provimento, e posteriormente interposto agravo interno cuja decisão monocrática ou acórdão também negar provimento, deverá fazer reclamação.
+P1007 Sentença mantém o processo na Justiça Estadual, deve-se apelar + reclamar.
+P1009 Decisão monocrática que negou a apelação, deve-se reclamar + agravar interno ou opor embargos de declaração (verificar com a correção qual o melhor meio).
+P1010 Em todos os casos acima, recomenda-se interpor reclamação com base no Tema 1234 (valor de alçada superior a 210 salários mínimos) e, cumulativamente, no Tema 6 — este último, quando a parte não preencher os requisitos exigidos.
+P1011 Nos casos em que o processo tramita na Justiça Federal e o juízo declinou sua competência para a Justiça Estadual, sendo o valor de alçada de fato superior a 210 salários mínimos, deve-se interpor a reclamação acompanhada do recurso cabível, bem como consultar a correção antes de iniciar a minuta.
+P1021 Quando a tutela de urgência é indeferida:
+P1024 Em processo que tramita perante a Justiça Estadual, mas a competência pertence à Justiça Federal — seja em razão de o valor da causa superar 210 salários mínimos, seja por envolver medicamento sem registro na ANVISA (como o canabidiol), seja por tratar-se de medicamento Grupo 1A ou estratégico:
+P1026 Fazer embargos de declaração.
+P1027 Valor de alçada superior a 210 SM ou medicamento 1A ou estratégico - se o embargos não for acolhido, deve-se: fazer a reclamação + agravo de instrumento. Falar sobre a incompetência (Tema 1234).
+P1028 Canabidiol - produto sem registro na ANVISA - se o embargos não for acolhido, deverá ser interposto Agravo de Instrumento. Se, após a decisão do Agravo de Instrumento, a incompetência não for reconhecida, caberá a interposição de Agravo Interno. Por fim, caso o Agravo Interno seja negado, o passo seguinte será o ajuizamento de Reclamação - neste caso, verificar se não houve prolação de sentença no processo de origem. 
+P1030 Diante de decisão monocrática ou acórdão que deferir o pedido de agravo de instrumento da parte autora — determinando que o Estado forneça canabidiol ou outro medicamento sem registro na ANVISA —, deverá ser adotada a seguinte estratégia recursal cumulativa: além das contrarrazões, caberá a oposição de embargos de declaração, seguida de reclamação.
+P1031 Da mesma forma, caso seja proferida decisão que dê provimento à apelação da parte autora, deverão ser interpostos, simultaneamente, a reclamação + recurso cabível.
+P1033 Diante de decisão monocrática ou acórdão que deferir o pedido de agravo de instrumento da parte autora — determinando que o Estado forneça medicamento cujo o custo é superior a 210 SM —, deverá ser adotada a seguinte estratégia recursal cumulativa: além das contrarrazões, caberá a oposição de embargos de declaração, seguida de reclamação.
+P1034 Da mesma forma, caso seja proferida decisão que dê provimento à apelação da parte autora, deverão ser interpostos, simultaneamente, a reclamação + recurso cabível.
+P1036 Valor de alçada superior a 210 - Tema 1234 - em face de decisão monocrática que negou provimento ao agravo de instrumento: agravo interno + reclamação. Ou, em caso de acórdão que negou provimento ao agravo interno em sede agravo de instrumento: reclamação + embargos — nesta hipótese, verificar previamente a correção antes de prosseguir e verificar se não houve prolação de sentença no processo de origem.
+P1038 Reclamação sobre o Tema 6/STF 
+P1042 Quando o pedido de medicamento fora do SUS é deferido: 
+P1044 Caberá reclamação quando restar evidente que a parte não cumpriu os requisitos cumulativos estabelecidos pelo Tema 6 do STF. Nessa hipótese, o valor do tratamento deverá ser superior a R$ 150.000,00.
+P1045 Da mesma forma, caberá reclamação quando o medicamento for contraindicado pela CONITEC e o valor do tratamento anual superar R$ 50.000,00. Obs: caso a ação envolva medicamento contra a CONITEC + medicamento fora do SUS, os valores devem ser somados. Se o total ultrapassar R$ 50.000,00, deverá ser feita a reclamação.
+P1047 Na hipótese do primeiro caso (item 1), deverá ser analisado, ainda, se a parte reside em outro Estado e se possui bens que demonstrem sua capacidade financeira.
+P1048  
+P1050 Reclamação sobre o Tema 1234/STF - Quando o juízo não aplica a tabela CMED PMVG para cumprimento da obrigação:
+P1052 Quando o juízo deixar de aplicar a tabela CMED/PMVG no cumprimento da obrigação de fornecimento de medicamento, notadamente nas hipóteses em que a impugnação ao bloqueio não for acolhida e o valor praticado for significativamente superior ao preço de referência fixado pela CMED/PMVG, desde que o custo anual do tratamento exceda R$ 50.000,00 (cinquenta mil reais).
+P1055 Orientações Gerais da Reclamação:
+P1057 Deve-se sempre analisar o processo por inteiro: se a pendência estiver no processo de segundo grau, analise também o de primeiro grau; se, ao contrário, a pendência for do processo de primeira instância, mas houver processo em segunda instância, analise-o igualmente. 
+P1058 Da mesma forma, caso existam processos tanto na Justiça Estadual quanto na Justiça Federal, ambos devem ser analisados. Tudo isso a fim de evitar que a minuta seja elaborada de forma incorreta.
+P1059 Antes de redigir a minuta de reclamação, estude o processo e consulte a correção para verificar se a interposição é, de fato, necessária.
+P1066 OBSERVAÇÃO IMPORTANTE SOBRE A RECLAMAÇÃO:
+P1069 Deve-se considerar a data de ajuizamento da ação nos casos de reclamação relativas ao Tema 1234. Quando o medicamento é de responsabilidade da União — classificado como 1A, estratégico e com valor superior a 210 salários mínimos —, a reclamação somente poderá ser interposta em ações ajuizadas após a publicação da ata de julgamento do Acórdão (19/09/2024).
+P1071 O acórdão (p. 122) estabeleceu que a modulação dos efeitos relativos às regras de competência para os casos envolvendo medicamentos do Grupo 1A e Estratégico considera como marco a data de publicação da ata de julgamento, em 19/09/2024. Dessa forma, os processos ajuizados antes dessa data permanecem sob a competência da Justiça Estadual, sem deslocamento, sendo vedada expressamente a suscitação de conflito negativo de competência. A atribuição de competência à Justiça Federal aplica-se apenas aos processos ajuizados após a publicação da ata de julgamento. 
+P1073 Para ações que envolvam exclusivamente o Canabidiol, deve-se observar a data de ajuizamento da ação, tendo em vista que, como fundamento, utiliza-se o Tema 1234. Considerando que a ata de publicação do acórdão ocorreu em 19/09/2024, essa data é determinante para a interposição de reclamação nos casos em que se questiona apenas o Tema 500. Contudo, quando se pretende questionar simultaneamente os Temas 500 e 6, a data de ajuizamento “não constitui parâmetro relevante”; nesse caso, altera-se apenas a fundamentação do cabimento, sendo o Tema 6 a base jurídica a ser utilizada. 
+P1077 E-mail ao Ministério da Saúde - solicitação de cumprimento ou depósito judicial 
+P1078 Tratando-se de processo em trâmite na Justiça Federal, em que a decisão, decisão monocrática, a sentença tenha deferido o fornecimento de medicamento de responsabilidade federal (1A; Componente Estratégico; valor anual seja superior a 210 salários mínimos, na forma do Tema 1234; etc.), deve-se encaminhar e-mail ao Ministério da Saúde solicitando o cumprimento ou a  realização de depósito judicial nos autos do processo.
+P1079 A intenção é evitar a ocorrência de bloqueios na conta do Estado em decorrência de simples falha ou ausência de comunicação entre a Advocacia-Geral da União e o Ministério da Saúde.
+P1080 Para tanto, o assessor responsável pelo processo, ao identificar o deferimento do pedido de fornecimento do medicamento, ficará encarregado do envio do e-mail, que deverá ser encaminhado por meio de seu e-mail funcional, com cópia para o e-mail do Núcleo de Saúde (saude@pge.mt.gov.br). [LINKS: mailto:saude@pge.mt.gov.br]
+P1081 Segue, abaixo, o modelo de e-mail a ser utilizado. Basta clicar no “M”, localizado na parte superior esquerda, para aproveitar o modelo dentro de seu próprio campo de e-mail:
+P1082 OBS: é necessário enviar a cópia do processo. 
+P1084 Rascunho de e-mail para envio
+P1085 Para
+P1086 atendimento.satjud@saude.gov.br
+P1087 Cc
+P1088 Pessoa
+P1089 Cco
+P1090 Núcleo Saúde - Sub-Judicial [LINKS: mailto:saude@pge.mt.gov.br]
+P1091 Assunto
+P1092 Autos nº. XXXXXXXXXXXXXX. Solicitação de cumprimento ou depósito judicial. Judicialização da saúde
+P1094 Número do Processo
+P1096 Juízo
+P1098 Assunto
+P1099 Judicialização de saúde - medicamento 
+P1100 Parte Autora
+P1102 Parte Ré
+P1103 União Federal e Estado de Mato Grosso 
+P1106    Prezados(as), 
+P1108   Nos autos em epígrafe, cuja cópia integral segue em anexo, houve prolação de decisão judicial da Justiça Federal com determinação de que a União forneça o seguinte medicamento:
+P1110 “”
+P1111 (Transcrever o dispositivo e/ou trecho da decisão judicial com menção específica sobre o medicamento; a quantidade/posologia; e a periodicidade, se houver)
+P1112   Dessa forma, requer-se que o Ministério da Saúde efetue o cumprimento da obrigação ou o respectivo depósito judicial, em valor suficiente ao custeio do tratamento determinado judicialmente, isto é, o valor máximo constante de Preço Máximo de Venda ao Governo (PMVG) referente ao Estado de Mato Grosso, com alíquota de 17%, multiplicado pela dosagem deferida judicialmente, multiplicado por 6 (seis) meses.
+P1113   Solicita-se, ainda, que após a efetivação do depósito seja encaminhado o respectivo comprovante para juntada aos autos e acompanhamento do cumprimento da determinação judicial.
+P1114   Este e-mail será juntado no processo judicial para fins de demonstração de ciência pelo Ministério da Saúde e requerimento de imposição de sanções.
+P1115   Permanecemos à disposição para eventuais esclarecimentos adicionais.
+P1116  Qualquer dúvida ou sugestão pode ser encaminhada também ao whatsapp (65)-9-9226-6963.
+P1117   Atenciosamente,

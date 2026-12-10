@@ -1,0 +1,8 @@
+interface:
+  display_name: Checklist — Medicamentos
+  short_description: Inserir na primeira página da contestação o checklist dos tópicos
+    inseridos e excluídos
+  default_prompt: Use $checklist-contestacao-medicamentos para inserir o checklist de
+    conferência na primeira página da minuta montada.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+interface:
+  display_name: Coordenação — Medicamentos
+  short_description: Coordena as dez habilidades da contestação de medicamentos
+  default_prompt: Use $contestacao-medicamentos para analisar os autos, recomendar
+    o modelo institucional e aguardar minha aprovação antes de montar a contestação.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

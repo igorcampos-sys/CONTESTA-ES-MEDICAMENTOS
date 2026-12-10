@@ -1,0 +1,10 @@
+{
+  "name": "contestacao-fora-sus-dois-ou-mais",
+  "version": "1.0.9",
+  "description": "Fluxo institucional de Medicamentos da CDSP/PGE-MT, com 13 habilidades e referências consolidadas.",
+  "author": {
+    "email": "igorcampos@pge.mt.gov.br",
+    "name": "Igor Diego Campos"
+  },
+  "displayName": "Contestação - Medicamento Fora do SUS - Um medicamento ou mais"
+}

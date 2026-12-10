@@ -1,0 +1,8 @@
+interface:
+  display_name: NATJus — Medicamentos
+  short_description: Analisar integralmente a nota técnica individual e selecionar
+    fundamentos e recortes fiéis úteis à d
+  default_prompt: Use $analisar-natjus-medicamentos para executar esta etapa com os
+    documentos do caso e as regras institucionais.
+policy:
+  allow_implicit_invocation: true

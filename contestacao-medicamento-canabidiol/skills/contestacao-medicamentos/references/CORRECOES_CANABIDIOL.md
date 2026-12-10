@@ -1,0 +1,133 @@
+# Correções de canabidiol aprovadas em 22/10/2026
+
+Aplicar em novas minutas e correções de canabidiol. Estas orientações expressas prevalecem sobre instruções anteriores conflitantes. Não transportar fatos do processo de treinamento para outros casos.
+
+1. Toda a peça deve usar entrelinhas 1,15, inclusive citações, títulos e pedidos, preservando as demais características do modelo.
+2. Não inserir “SÍNTESE DO CASO E DELIMITAÇÃO DA DEFESA”; remover esse capítulo das minutas em revisão. Relatórios internos permanecem fora da peça.
+3. Nunca deixar na peça observações editoriais amarelas, avisos de “PENDENTE DE REVISÃO JURÍDICA”, comandos ao revisor ou declarações de não validação para protocolo. Registrar divergências e pendências no dossiê e na comunicação externa à peça, sem ocultar riscos. Exceção de 30/11/2026, restrita à primeira página: checklist de conferência da habilidade Checklist, retirado antes do protocolo.
+4. Aplicar integralmente a habilidade Preliminares — Medicamentos também aos processos de canabidiol. Conferir todas as hipóteses e seus pressupostos, não somente competência por ausência de registro. Registrar cabíveis, não cabíveis e pendentes com prova; não inserir teses sem suporte.
+5. Preservar a aparência de cada tópico no modelo fonte. Não acrescentar fundo cinza, bordas ou tabelas aos títulos/separadores que têm fundo branco. Em especial, o título “DEFESA CONTRA PRODUTO SEM REGISTRO, MAS COM AUTORIZAÇÃO DE IMPORTAÇÃO PELA ANVISA” e seus traços separadores permanecem em fundo branco, como no modelo. Não generalizar o estilo das caixas de tópicos a todos os títulos.
+6. Preservar o tópico institucional “IMPORTAÇÃO AUTORIZADA PELA AGÊNCIA: NÃO COMPROVAÇÃO. REGULAMENTAÇÃO DA ANVISA: NECESSIDADE DE. REQUERIMENTO INDIVIDUAL (CADASTRAMENTO) E FORMALIDADES.” Não excluir nem substituir por redação própria intitulada “REGULARIDADE SANITÁRIA E IDENTIFICAÇÃO DO PRODUTO” ou equivalente. Recuperar texto e apresentação diretamente do modelo. Divergências documentais e regulatórias não autorizam substituição silenciosa: registrar externamente para revisão, sem inventar ausência documental.
+7. Preservar o tópico “RECEITUÁRIO ESPECÍFICO E AUSÊNCIA DO TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO - TCLE - DOCUMENTO ESSENCIAL À PROPOSITURA DA AÇÃO.” e sua fundamentação institucional. Desde 23/10/2026, o usuário autoriza seu preenchimento documental conforme os critérios abaixo; fica substituída a reserva anterior de preenchimento exclusivamente humano.
+8. Em “IMPRESCINDIBILIDADE CLÍNICA E IMPOSSIBILIDADE DE SUBSTITUIÇÃO (ESGOTAMENTO DAS OPÇÕES TERAPÊUTICAS NACIONAIS).”, preencher “No caso, XXXXX.” com análise breve e objetiva dos documentos dos autos sobre alternativas terapêuticas utilizadas, respostas, falhas ou contraindicações efetivamente demonstradas. Citar IDs/páginas. Não inferir ausência de tratamento a partir de arquivo inacessível, nem produzir narrativa extensa ou repetir toda a fundamentação fixa.
+9. Após os tópicos específicos de canabidiol, desenvolver também a defesa de medicamento fora do SUS com as habilidades deste plugin e os tópicos institucionais pertinentes. Não saltar diretamente para o NATJus. Consultar a tabela institucional de tópicos objetivos, buscar canabidiol para a indicação e faixa etária do caso e abrir o documento vinculado. A tabela é localizador, não substitui leitura. Preservar texto fixo, reservas humanas e recortes institucionais; não criar tópico genérico quando a fonte não puder ser lida.
+10. Coordenar as duas partes: preliminares pertinentes, defesa específica de canabidiol, defesa de fora do SUS, NATJus com transcrições e síntese correspondente, requisitos subjetivos e pedidos conforme o modelo e o caso. Evitar duplicações e pedidos contraditórios. Preservar laudo, imagens, tarjas e área financeira reservada. Rever enquadramento efetivo sem afirmar que autorização sanitária equivale a registro.
+11. Nas correções de minuta existente, editar a mesma cópia vinculada ao SPA e conferir tipo/nome originais. Verificar entrelinhas 1,15, exclusão da síntese e avisos amarelos, títulos brancos preservados, tópicos de importação e TCLE restaurados, casuístico breve, preliminares e defesa fora do SUS. Conferir salvamento no Docs e PDF persistido no SPA, se houver, sem assinar, protocolar ou tramitar.
+
+O processo usado como exemplo motivou estas correções; seus dados, laudos e conclusões não integram as regras gerais.
+
+
+## Tópico objetivo pronto: substituição integral e conferência no Drive — 19/11/2026
+
+Esta regra prevalece sobre orientações anteriores conflitantes na seleção, montagem e auditoria do tópico objetivo de canabidiol.
+
+1. Localizar na planilha institucional o tópico correspondente ao medicamento, à indicação e à faixa etária. Ler o arquivo e a seção exata no Google Drive antes de usar. Uma mesma linha pode reunir tópico, anexos e versões alternativas. Não escolher pela posição do link, somente pelo nome do arquivo ou por similaridade. Confirmar o conteúdo e os limites do bloco. Se houver fonte expressamente indicada pelo usuário e compatível com o caso, ela prevalece sobre outro arquivo da planilha.
+2. Para canabidiol em epilepsia de crianças e adolescentes, a fonte objetiva confirmada é [Canabidiol para Epilepsia — Criança e adolescente, seção Requisitos objetivos e aspectos gerais](https://docs.google.com/document/d/1a3ehBU6C9fjuys27KxubwBLLRXa6SA0PiX94Q1pkibU/edit?tab=t.0#heading=h.dbr2uxuc6og7). A seção contém os blocos de ausência de previsão no protocolo, rejeição de incorporação pela CONITEC, alternativas disponíveis e evidências científicas. Encerrar antes do capítulo “IMPROCEDÊNCIA IMEDIATA OU PRODUÇÃO DE PROVA PERICIAL”. Arquivos de apoio ou com título semelhante não substituem essa seção.
+3. Havendo tópico objetivo pronto, substituir integralmente o bloco genérico “DEFESA CONTRA MEDICAMENTO FORA DO SUS”, desde a instrução editorial, o separador e o título até a última linha do bloco. Copiar e colar a seção institucional exata do Drive na mesma minuta nativa, com a formatação da origem. É vedado aproveitar texto do genérico, mesclar versões, reescrever, adaptar, omitir ou acrescentar redação ao tópico copiado. Manter o genérico exclusivamente quando se confirmar que não há tópico objetivo aplicável. Fila, dificuldade de acesso ou falha de cópia não demonstram inexistência de tópico.
+4. Se o tópico pronto já trouxer a fundamentação de CONITEC, retirar o bloco genérico ou redundante que cumpre a mesma função. Preservar os capítulos subjetivos e os demais blocos próprios do modelo. Levar ressalvas de aplicação e divergências documentais ao dossiê ou à revisão humana, fora do texto fixo copiado.
+5. Conferir diretamente no Google Drive, com origem e minuta abertas, o texto integral e a aparência de cada título: fonte, tamanho, cor, negrito, itálico, fundo, bordas, recuos, entrelinhas e alinhamento. Conferir a ordem, as tabelas e as imagens, inclusive suas posições e proporções. A comparação apenas textual não valida a cópia. Usar a conferência nativa no Drive sem depender de download. Não declarar fidelidade visual quando ela não tiver sido verificada.
+
+## Interpretação de receita e TCLE — orientação de 23/10/2026
+
+- Ler a receita original, sua data, identificação do produto, concentração de CBD e teor de THC. Não confundir mg/ml de CBD com percentual de THC. Não presumir THC acima de 0,2% pela marca ou concentração de CBD. Teor não informado não prova teor menor ou igual a 0,2%; registrar a lacuna.
+- Manter o bloco institucional iniciado por “Para os produtos com THC acima de 0,2%” até o parágrafo das doenças debilitantes graves somente quando a receita comprovar THC superior a 0,2%. Remover a instrução amarela em colchetes e a orientação azul entre parênteses. Conferir as condições clínicas e contraindicações efetivas, sem inventá-las. Sem prova de THC superior, excluir esse bloco condicional, preservando a fundamentação geral do Controle Especial sem afirmar concentração não comprovada.
+- No casuístico, escolher a alternativa de Controle Especial para THC até 0,2%, ou a alternativa de Notificação de Receita A para THC superior a 0,2%, conforme prova e regime aplicável; remover “SUBSTITUIR”, “e/ou” e a alternativa incompatível. Antes de alegar ausência de receita, conferir se ela já consta dos autos. Havendo formulário, descrever apenas a deficiência comprovada; nunca afirmar inexistência contra documento presente.
+- Comparar a data efetiva de emissão com a data de revisão, registrando ambas e o número de dias. Manter a alegação de prazo superior a 30 dias somente com data legível e suporte no regime normativo aplicável; retirar se não ultrapassou 30 dias. Não usar data do laudo, juntada, impressão ou carimbo sem comprovar que é a emissão. Data em branco ou ilegível não permite declarar vencimento: descrever a ausência da data e a impossibilidade de aferição. Conferir fonte oficial vigente antes de afirmar prazo.
+- O argumento de exigência e insuficiência/ausência de TCLE deve ser examinado em todos os casos, conforme orientação do usuário. Conferir integralmente os termos e assinaturas do paciente/responsável e prescritor. Manter a alegação institucional de ausência de TCLE devidamente assinado quando sustentada pelos documentos; se houver termo incompleto ou referente a outros tratamentos, identificá-lo e apontar a deficiência efetiva. Não repetir como fato universal que as partes nunca juntam TCLE, nem negar termo válido existente. Documento inacessível impede concluir ausência absoluta; delimitar ao acervo examinado e registrar pendência fora da peça.
+- No campo “[XXXXXXXXX - EVENTUAL IMAGEM OU DESCRIÇÃO MAIS DETALHADA DO CASO]”, transcrever o trecho da receita que comprove o teor de THC, com ID e página, quando aplicável. Transcrever trechos pertinentes do receituário ou do TCLE dos autos para demonstrar as deficiências documentadas. Preservar a imagem institucional do TCLE e aplicar as reservas de revisão humana quando faltar leitura suficiente.
+- Preservar o restante da fundamentação, imagens institucionais e formato, com entrelinhas 1,15. Editar a mesma minuta vinculada ao SPA, conferir salvamento no Drive e PDF persistido; não assinar, protocolar ou tramitar.
+
+## Redação sobre validade da receita — 23/10/2026
+
+Ao redigir a parte da receita, quando a análise documental apontar ausência da data necessária à aferição da validade, usar a expressão exata “está sem data de validade”, em lugar de “com o campo de data em branco” ou “está com o campo de data em branco”. Esta é a redação expressamente preferida pelo usuário. Preservar no dossiê a descrição literal do documento e distinguir ausência de data de vencimento comprovado: a expressão não autoriza afirmar prazo expirado nem validade por tempo indeterminado. Manter os demais critérios de análise e a citação do ID/página.
+
+## Juizado em canabidiol — ensinamento aprovado em 23/10/2026
+
+- Não omitir o tópico de Juizado apenas porque o pedido envolve canabidiol ou porque a ação foi proposta pelo Ministério Público. Quando o beneficiário for maior de 18 anos e o valor processual comprovado estiver dentro do limite inclusivo de 60 salários mínimos, conferir e aplicar a hipótese institucional de Juizado da Fazenda Pública, observadas as exclusões legais, o objeto individual ou coletivo, o órgão e o rito já utilizado.
+- A atuação do MP em favor de pessoa física individualizada não é motivo automático para descartar o Juizado. Ler e inserir, quando pertinente, o tópico institucional “MINISTÉRIO PÚBLICO: ATUAÇÃO COMO SUBSTITUTO PROCESSUAL. JUDICIALIZAÇÃO DA SAÚDE: ATUAÇÃO EM FAVOR DE PESSOA FÍSICA. COMPETÊNCIA DO JUIZADO DA FAZENDA PÚBLICA.” disponível no documento de preliminares https://docs.google.com/document/d/128LeApdNakqt-DIeUGicmXawa8Wk6ODX/edit . Preservar sua fundamentação integral; distinguir substituição em tutela individual de demandas sobre direitos difusos ou coletivos, sem presumir incapacidade pela doença.
+- Usar o tópico autônomo03 indicado em JUIZADO_MODELO_03.md, preenchendo valor e parâmetro salarial do ano pertinente. Se o valor inicial já está no limite, excluir a variante condicionada ao acolhimento de impugnação do valor. Não duplicar tópico se já presente nem usar condição de menor de idade para beneficiário adulto.
+- Ler o complemento da comarca no documento institucional https://docs.google.com/document/d/1W_0jz4JraH2IeMF1V46QwwHV9g9VZ2M-Yz50oCB7Bns/edit . Preservar os parágrafos e o recorte institucional aplicável. Quando a comprovação vier dos autos, transcrever o trecho pertinente. Se a Vara Única acumular competência geral e de Juizado, requerer adequação ao rito no próprio juízo, conforme o modelo; não inventar outro órgão nem pedir remessa física desnecessária.
+- Quando houver pedido principal de competência da Justiça Federal, apresentar a aplicação do rito estadual dos Juizados subsidiariamente, caso mantida a competência estadual. Tornar essa ordem expressa também no pedido final, evitando conclusões simultâneas incompatíveis.
+- A autorização de inclusão dada pelo usuário para uma minuta vale para executar essa correção sem pedir nova confirmação do mesmo ato. Nos casos seguintes, aplicar os critérios documentais e o fluxo de autorização já vigente; não transportar idade, valor ou comarca deste processo. Registrar conclusão e fontes no dossiê, conferir entrelinhas1,15, imagens, salvamento na mesma minuta e PDF persistido, sem assinatura/protocolo/tramitação.
+
+## Tópicos subjetivos e prova documental — ensinamentos de 23/10/2026
+
+Aplicar antes do tópico da Nota Técnica individual, preservando a ordem do modelo: solicitação por e-mail à Ouvidoria; ausência de requerimento administrativo; laudo superficial/sem requisitos mínimos; Nota Técnica. A ordem não obriga a manter hipótese incompatível com os autos. Ler o modelo original e decidir cada capítulo e alternativa separadamente, com ID/página no dossiê.
+
+### Requerimento administrativo e atendimento
+
+- Conferir solicitação, protocolo, LME, entrega e resposta administrativa. Distinguir o tópico específico de e-mail à Ouvidoria do tópico geral de ausência de requerimento. Não alegar inexistência de solicitação ou negativa se os autos comprovam requerimento e resposta de não fornecimento; atendimento particular, por si só, não elimina esses documentos.
+- Em “a parte autora se consultou com médico privado, conforme se observa”, examinar os indícios apontados pelo usuário e conferir a origem do atendimento. Manter a afirmação quando houver suporte documental e transcrever logo abaixo o trecho do laudo ou documento dos autos que a demonstra, com ID e página. Mera suspeita ou timbre de hospital privado, universitário ou filantrópico não prova consulta particular paga nem afasta atendimento pelo SUS; registrar dúvida e não converter indício em fato certo.
+- Manter “a parte autora se consultou por meio de seu plano de saúde” quando documento do caso demonstrar atendimento pelo plano (como Unimed, MT Saúde, Bradesco Saúde ou outro). Transcrever o trecho correspondente, com ID e página. Conferir identidade do beneficiário, vínculo e atendimento pertinente; não presumir plano pela marca do hospital ou inferir capacidade financeira.
+- A alternativa de simples prescrição sem comprovação de entrega à Administração exige efetiva falta dessa comprovação. Excluir se protocolo, recebimento ou resposta administrativa comprovar entrega do pedido.
+- Para “conforme espelho do Sistema de Regulação (SISREG) em anexo, a parte autora não se consultou no Sistema Único de Saúde”, examinar o espelho SISREG III efetivamente juntado e a prova de plano mencionada pelo usuário; transcrever o trecho pertinente, com ID e página, somente quando seus dados sustentarem a alegação. Não inventar consulta ao sistema nem transformar ausência de um registro em prova universal de que a pessoa nunca se consultou no SUS ou de que não requereu medicamento em outro canal.
+- Remover alternativas inaplicáveis, marcadores “[imagem]”, texto laranja/amarelo e instruções editoriais após o preenchimento. A conclusão “Logo, não houve negativa administrativa” depende da prova do caso, não resulta automaticamente de consulta privada ou plano.
+
+### Laudos e requisitos formais
+
+- Ler integralmente os laudos, receitas e documentos correlatos; confrontar com a Nota Técnica. Manter o tópico institucional “LAUDO SUPERFICIAL, GENÉRICO E SEM OS REQUISITOS MÍNIMOS. LAUDO FUNDAMENTADO E CIRCUNSTANCIADO: INEXISTÊNCIA.” quando forem demonstradas insuficiências pertinentes; se o documento for completo e os fundamentos não se aplicarem, retirar o tópico conforme orientação do usuário.
+- No trecho “não possui os seguintes elementos mínimos”, selecionar somente os elementos efetivamente ausentes: data de emissão; assinatura qualificada quando documento originalmente eletrônico; assinatura e carimbo ou CRM quando manuscrito; telefone e/ou e-mail profissional; endereço profissional ou residencial do médico. Não reproduzir a lista inteira como se todos faltassem.
+- Reconhecer expressamente os elementos presentes quando necessário para delimitar a impugnação. Não alegar ausência de data ou assinatura que estão visíveis. Documento manuscrito/assinado manualmente e depois digitalizado não se torna documento originalmente eletrônico que exija assinatura qualificada apenas por estar em PDF.
+- Distinguir existência de relatório e de histórico clínico de suficiência formal/científica. Se houver tratamentos, evolução e exames descritos, não afirmar que nada foi relatado; apontar apenas a lacuna específica. Se a Nota Técnica reconhecer relatório fundamentado, preservar essa informação e distinguir a crítica formal, sem ocultar a divergência.
+- No campo “[imagem, com grifos nas partes essenciais]”, transcrever o trecho pertinente do laudo dos autos, com ID e página e contexto suficiente para verificar a alegação.
+- Preservar fundamentação fixa do modelo e adaptar apenas alternativas e casuístico autorizados. Evitar conclusão absoluta de inexistência de laudo quando houver relatório: delimitar ao não atendimento integral dos requisitos comprovadamente faltantes.
+
+### Montagem e conferência
+
+- Inserir as transcrições em parágrafos próprios, no espaço indicado do tópico correspondente, fora da caixa ou tabela do título. Identificar o documento, ID e página.
+- Entrelinhas 1,15. Texto casuístico normal/preto, com negritos pontuais; não herdar negrito integral, tamanho ou estilo de título. Manter título inteiro e com o próximo parágrafo quando necessário.
+- Editar a mesma minuta, preservar o restante e as imagens anteriores, confirmar salvamento no Drive e PDF persistido no SPA. Conferir a versão final após correções de paginação. Não assinar, protocolar ou tramitar.
+- Estes ensinamentos são gerais; nomes, valores, atendimentos, datas e deficiências dos documentos do processo de treinamento não devem ser transportados a outros casos.
+
+
+## Ensinamentos consolidados — revisão de 28/10/2026
+
+Estas orientações posteriores prevalecem nos pontos conflitantes acima. São regras de trabalho; dados e conclusões do caso que motivou a revisão não devem ser transportados para outros processos.
+
+### Fidelidade ao modelo e alcance da autorização
+- Ser fiel ao modelo institucional efetivamente lido. Não inventar, parafrasear, resumir, suavizar ou substituir fundamentação e conclusões fixas por comentários analíticos próprios. Adaptar somente campos e alternativas autorizados, com suporte documental.
+- Se o usuário apontar redação inventada, comparar com a fonte e recuperar literalmente os trechos correspondentes, inclusive conclusão, marcadores e negritos. Não substituir a passagem retirada por outra explicação nova.
+- Na peça não inserir comentários como “a impugnação recai sobre essas insuficiências”, “a controvérsia deve concentrar-se” ou justificativas do método de análise em substituição ao texto institucional. Ressalvas de auditoria e limitações de acesso ficam fora da peça.
+- Fidelidade textual não autoriza inventar ausência documental nem reproduzir uma alternativa factual incompatível com prova presente. Se o preenchimento não puder ser verificado, preservar a fundamentação fixa e registrar a pendência externamente; não declarar a etapa concluída.
+
+### Juizado, tópicos fora do SUS e imagens
+- O complemento de Juizado deve conservar fonte, tamanho e espaçamento do corpo institucional; não herdar Arial ou outra fonte do documento de origem. Conferir especialmente a transição entre o corpo e os parágrafos finais.
+- Legendas dos recortes: Times New Roman, tamanho 10, identificação da fonte real, ID e página. Aplicar entrelinhas 1,15 e manter legenda junto ao recorte.
+- Preservar a aparência institucional de TODOS os tópicos de fora do SUS, inclusive ausência de previsão no protocolo, existência de alternativas e ausência de evidências científicas de alto nível. Não aplicar recuo de citação aos títulos.
+- Cada recorte ou fluxograma deve ficar em parágrafo próprio, com alinhamento e proporções conferidos. Nunca inserir imagem dentro de palavra, texto corrido ou caixa de título. Ao copiar conteúdo nativo, calcular posições a partir do conteúdo efetivamente inserido, incluindo imagens, notas e tabelas; não reutilizar offsets da fonte sem mapeamento.
+- Conferir a imagem renderizada da peça, não apenas propriedades da API. Evitar títulos e introduções órfãos, legenda em outra página, recortes cortados e espaços excessivos. Não juntar todos os parágrafos em uma cadeia de “manter com o próximo”.
+
+### Receita médica e TCLE
+- Excluir o bloco condicional de THC superior a 0,2% quando esse teor não estiver comprovado não autoriza eliminar o restante dos critérios do tópico nem criar um casuístico novo.
+- Conferir separadamente e selecionar, conforme o documento e o regime aplicável, as alternativas institucionais sobre Receita de Controle Especial, Notificação de Receita A, validade e TCLE. Não deixar “e/ou”, “SUBSTITUIR” ou alternativa incompatível após preencher.
+- Para THC comprovadamente superior a 0,2%, verificar também as condições clínicas e contraindicações indicadas no modelo, inclusive idade, doenças debilitantes graves/ameaça à vida, gestação e lactação, sem presumir qualquer delas.
+- Manter a conclusão institucional iniciada por “A ausência de qualquer desses requisitos, isoladamente considerada...” quando os pressupostos documentais selecionados estiverem demonstrados. Não substituí-la por comentário próprio. Se não houver acesso à receita ou ao TCLE, não afirmar vencimento ou ausência absoluta; registrar a pendência fora da peça e não apresentar um preenchimento simulado.
+- Preservar o texto jurídico fixo e a análise das exigências remanescentes, mesmo quando o bloco de THC elevado seja excluído.
+
+### Solicitação administrativa e LME
+- Não retirar o tópico institucional “SOLICITAÇÃO POR E-MAIL À OUVIDORIA DA SECRETARIA ESTADUAL...” apenas porque a nota responde que há pedido administrativo ou porque existe declaração de não padronização.
+- Na hipótese indicada pelo usuário, conferir o documento de solicitação/LME demonstrado no corpo do tópico: a sua existência efetiva nos autos é o critério para a exclusão. Distinguir esse formulário de prescrição, declaração municipal/estadual de não padronização, resposta administrativa e e-mail.
+- Preservar a imagem institucional do LME e os fundamentos do fluxo. Não inventar envio de e-mail, falta de protocolo ou inexistência de negativa contra a documentação. Decidir alternativas distintas com base nos documentos.
+
+### Laudo médico
+- Na hipótese de laudo com assinatura digital apontada pelo usuário, manter o tópico institucional “LAUDO SUPERFICIAL, GENÉRICO E SEM OS REQUISITOS MÍNIMOS...” e os requisitos normativos no corpo, preenchendo somente as alternativas comprovadas e transcrevendo o trecho pertinente do laudo, com ID e página.
+- Não retirar o tópico automaticamente porque existe relatório ou porque o NATJus respondeu que há laudo fundamentado. Preservar as informações da nota e a prova contrária, sem inventar faltas.
+- Preservar os parágrafos e a conclusão institucionais em vez de criar uma nova argumentação sobre histórico retrospectivo, superioridade de associação de componentes ou validade de assinatura.
+- Assinatura digital, por si só, não prova falta de assinatura qualificada. Não apontar como ausentes data, CRM, telefone ou endereço visíveis. Conservar a lista normativa integral e selecionar somente as deficiências verificadas no casuístico; limitações de validação ficam no dossiê.
+- Transcrições devem incluir contexto suficiente para conferir a lacuna alegada, sem ocultar ressalvas ou elementos favoráveis à parte autora.
+
+### NATJus: transcrições e síntese institucional
+
+- Transcrever literalmente as perguntas e respostas pertinentes da nota dos autos, com ID, página, continuação e ressalvas. Preservar a introdução, os itens comprovados da síntese e o fecho institucionais.
+- Preservar os reconhecimentos materiais da nota, como pedido administrativo, laudo fundamentado, autorização individual e não avaliação pela CONITEC. Distinguir autorização de importação de registro e não avaliação de rejeição.
+- Se o MCP retornar apenas parte do documento, verificar a paginação disponível e registrar a cobertura efetiva. Se o usuário fornecer o PDF, confirmar a identidade com o original antes de completar as transcrições.
+- Conferir as transcrições no documento salvo. Registrar no dossiê os trechos necessários ainda inacessíveis e verificar o salvamento conforme o fluxo autorizado.
+
+### Continuidade
+- Editar sempre a mesma minuta vinculada ao processo. Conferir tipo/nome e ID; não criar nova cópia, reaplicar modelo ou iniciar novo passo para corrigir conteúdo já existente.
+- Não parar depois de abrir o modelo quando a montagem já estiver autorizada. A autorização vigente de adaptação/correção não exige nova confirmação para o mesmo trabalho.
+- Ao pedido para salvar ensinamentos e continuar depois, registrar as regras gerais no plugin solicitado e o estado específico no dossiê do caso: documento, último salvamento confirmado, alterações realizadas, fonte das transcrições e pendências. Não continuar editando a peça até a retomada do usuário.
+
+## Consolidação de configuração — 06/11/2026
+Aplicar também [Configuração da minuta — ensinamentos consolidados](CONFIGURACAO_MINUTA_CONSOLIDADA.md), que reúne as regras de aparência, preservação do tópico objetivo, transcrições dos autos, preservação dos recortes institucionais, manutenção do tópico da Ouvidoria e salvamento verificado na mesma minuta. Os controles técnicos detalham a execução dessas orientações; não autorizam alterar texto fixo nem inventar fatos.
+

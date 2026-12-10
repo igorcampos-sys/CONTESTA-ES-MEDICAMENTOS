@@ -1,0 +1,8 @@
+interface:
+  display_name: Mérito — Medicamentos
+  short_description: Selecionar teses e tópicos de mérito para defesa do Estado em
+    medicamentos, preservando textos fixos
+  default_prompt: Use $selecionar-merito-medicamentos para executar esta etapa com
+    os documentos do caso e as regras institucionais.
+policy:
+  allow_implicit_invocation: true

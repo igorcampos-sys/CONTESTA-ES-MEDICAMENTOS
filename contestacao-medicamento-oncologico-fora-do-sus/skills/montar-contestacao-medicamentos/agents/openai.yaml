@@ -1,0 +1,8 @@
+interface:
+  display_name: Montagem — Medicamentos
+  short_description: Montar ou corrigir a contestação autorizada no mesmo Google Docs,
+    preservando tópicos, formatação, p
+  default_prompt: Use $montar-contestacao-medicamentos para executar esta etapa com
+    os documentos do caso e as regras institucionais.
+policy:
+  allow_implicit_invocation: true

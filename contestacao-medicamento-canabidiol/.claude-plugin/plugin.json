@@ -1,0 +1,10 @@
+{
+  "name": "contestacao-medicamento-canabidiol",
+  "version": "1.0.19",
+  "description": "Fluxo institucional CDSP/PGE-MT para analisar, selecionar modelos, montar e auditar contestações de medicamentos.",
+  "author": {
+    "email": "igorcampos@pge.mt.gov.br",
+    "name": "Igor Diego Campos"
+  },
+  "displayName": "Contestação - Medicamento Canabidiol"
+}

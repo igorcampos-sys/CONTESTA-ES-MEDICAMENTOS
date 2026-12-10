@@ -1,0 +1,8 @@
+interface:
+  display_name: Preliminares — Medicamentos
+  short_description: Avaliar preliminares de contestações de medicamentos, inclusive
+    competência, Juizado e valor da caus
+  default_prompt: Use $analisar-preliminares-medicamentos para executar esta etapa
+    com os documentos do caso e as regras institucionais.
+policy:
+  allow_implicit_invocation: true

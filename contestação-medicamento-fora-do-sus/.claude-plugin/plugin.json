@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "igorcampos@pge.mt.gov.br",
+    "name": "Igor Diego Campos"
+  },
+  "description": "Fluxo institucional CDSP/PGE-MT para analisar, selecionar modelos, montar e auditar contestações de medicamentos.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Productivity",
+        "composerIcon": "./assets/medicamentos-v123.png",
+        "defaultPrompt": "Analise os autos para contestação de medicamentos, consulte o acervo institucional e, concluída a análise, monte a minuta diretamente, sem pedir aprovação prévia.",
+        "developerName": "Igor Diego Campos",
+        "displayName": "Contestação - Medicamento Fora do SUS",
+        "logo": "./assets/medicamentos-v123.png",
+        "longDescription": "Reúne doze habilidades independentes: coordenação, triagem, documentos, NATJus, seleção de modelo, cálculos, preliminares, mérito, montagem, checklist de conferência, auditoria e fluxo de contestação no SPA PGE-MT. Exige modelo institucional lido; após a análise, monta a minuta sem aprovação prévia. Usa arquivos fornecidos e conectores disponíveis; não provisiona acesso ao Drive ou PJe.",
+        "shortDescription": "Contestações CDSP/PGE-MT"
+      }
+    }
+  },
+  "name": "contestação-medicamento-fora-do-sus",
+  "version": "1.3.13",
+  "displayName": "Contestação - Medicamento Fora do SUS"
+}
