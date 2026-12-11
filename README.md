@@ -10,3 +10,9 @@ Repositório dos plugins de elaboração de contestações de medicamentos (CDSP
 | `contestação-medicamento-fora-do-sus` | Medicamento (um) fora do SUS |
 | `contestacao-oncologico-nao-pactuado` | Oncológico incorporado ao SUS, não pactuado |
 | `minutas-contestacao-medicamentos-duplicata` | Duplicata do plugin de oncológico não pactuado |
+
+## Skills
+
+| Skill | Uso |
+|---|---|
+| `skills/fila-producao-assessor` | Percorre a Fila de produção (planilha Triagem MED) processo a processo e aciona o plugin do modelo (coluna G) |
