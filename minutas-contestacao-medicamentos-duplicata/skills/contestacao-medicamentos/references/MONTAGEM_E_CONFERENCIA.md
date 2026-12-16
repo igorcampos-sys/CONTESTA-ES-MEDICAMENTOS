@@ -3,12 +3,25 @@
 ## Preservação do modelo
 
 - Na primeira montagem, faça uma cópia nativa do modelo institucional e preserve o original. Em correção, leia a versão atual e altere a mesma minuta. A versão revisada e indicada pelo usuário prevalece como base. Use as ferramentas oficiais do Google Docs e controle de revisão quando disponível.
-- Preserve títulos, ordem, corpo fixo, pedidos, negritos, citações, tabelas, cabeçalhos, rodapés, logotipos, assinaturas gráficas e imagens institucionais. Copie tópicos autorizados literalmente e conserve sua estrutura. Preencha só os campos casuísticos com prova. Exclua alternativas conforme seus gatilhos. Aplique [Preliminares](PRELIMINARES.md) e mantenha integralmente os tópicos de plano privado e ausência de requerimento à Central de Regulação em Oncologia para decisão humana. Confira conclusão e pedidos linha a linha.
+- Preserve títulos, ordem, corpo fixo, pedidos, negritos, citações, tabelas, cabeçalhos, rodapés, logotipos, assinaturas gráficas e imagens institucionais. Copie tópicos autorizados literalmente e conserve sua estrutura. Preencha só os campos casuísticos com prova. Exclua alternativas conforme seus gatilhos. Aplique [Preliminares](PRELIMINARES.md), inclusive os gatilhos do tópico de plano privado e do relatório. Confira conclusão e pedidos linha a linha.
 - Procure marcadores, dados exemplificativos e campos em todas as partes da peça. Preserve integralmente blocos reservados ao preenchimento humano, inclusive instruções e cores. Nenhuma ressalva de trabalho integra uma lista ou tese institucional. Registre alterações e pendências para revisão em laranja na primeira página, em área destacável da minuta, sem editar a fundamentação para acomodá-las.
+
+## Relatório: trecho "Todavia, verifica-se que a parte autora..."
+
+Analise os documentos e avalie cada alternativa separadamente. Mais de uma pode permanecer.
+
+| Alternativa do modelo | Mantenha quando | Retire quando |
+|---|---|---|
+| "deixou de fazer o requerimento à Central de Regulação em Oncologia" | não houver requerimento à Central nos autos | houver requerimento à Central |
+| "está fazendo tratamento em hospital particular, não habilitado no SUS para serviços de alta complexidade em oncologia" | documento comprovar tratamento em hospital particular não habilitado | não houver essa prova, ou o hospital for habilitado (UNACON/CACON) |
+| "possui plano de saúde e não está fazendo tratamento em uma UNACON" | documento comprovar plano de saúde. Se o tratamento for em UNACON ou o local não estiver provado, escreva apenas "possui plano de saúde" | não houver documento de plano de saúde |
+| "não reside no Estado de Mato Grosso e está realizando seu tratamento no Hospital [nome] do Estado [nome]" | documento comprovar tratamento em hospital de outro Estado: preencha hospital e Estado. Se a residência fora de MT não estiver comprovada ou houver prova de residência em MT, retire "não reside no Estado de Mato Grosso e" | não houver documento de tratamento fora de MT |
+
+Una as alternativas mantidas em frase corrida, retire as barras "////", a instrução "(adaptar conforme o caso)" e o realce amarelo, corrija "n o" para "no" e deixe o texto em preto. Se nenhuma alternativa se aplicar, retire a frase inteira e registre em laranja na primeira página.
 
 ## Mérito e campos reservados
 
-- Aplique [Mérito](MERITO.md). Mantenha os campos institucionais reservados nos casos previstos e confira os gatilhos de fornecimento, requerimento, rede oncológica e rito antes de selecionar os tópicos. No relatório, adapte a alternativa indicada entre barras conforme os autos e retire a instrução "adaptar conforme o caso".
+- Aplique [Mérito](MERITO.md). Mantenha os campos institucionais reservados nos casos previstos e confira os gatilhos de fornecimento, requerimento, rede oncológica e rito antes de selecionar os tópicos.
 
 ## Conclusão e pedidos condicionais em vermelho
 
