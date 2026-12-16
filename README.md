@@ -9,7 +9,7 @@ Repositório dos plugins de elaboração de contestações de medicamentos (CDSP
 | `contestacao-medicamento-oncologico-fora-do-sus` | Oncológico fora do SUS |
 | `contestação-medicamento-fora-do-sus` | Medicamento (um) fora do SUS |
 | `contestacao-oncologico-nao-pactuado` | Oncológico incorporado ao SUS, não pactuado |
-| `minutas-contestacao-medicamentos-duplicata` | Duplicata do plugin de oncológico não pactuado |
+| `minutas-contestacao-medicamentos-duplicata` | Oncológico Compra Descentralizada (adaptações pendentes) |
 
 ## Skills
 

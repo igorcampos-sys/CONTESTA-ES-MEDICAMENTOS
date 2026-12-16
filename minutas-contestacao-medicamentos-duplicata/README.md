@@ -1,4 +1,4 @@
-# Contestação - Oncológico Não Pactuado no Claude
+# Contestação - Oncológico Compra Descentralizada no Claude
 
 Este pacote inclui a habilidade institucional da versão 1.3.22 do plugin da CDSP/PGE-MT.
 Use `contestacao-medicamentos` para o fluxo completo ou para a etapa solicitada.
