@@ -3,7 +3,7 @@
 ## Google Drive
 
 - [Acervo de modelos](https://drive.google.com/drive/folders/1OV2whYUfoVCskNEthB-X9obSFTRc0aMw) e [pasta Contestações](https://drive.google.com/drive/folders/1defXYM7mlv1DdJga1rshE3xftte4XRnb).
-- [Tópicos de medicamentos oncológicos](https://drive.google.com/drive/folders/1AcYyRuFz08cjdJdD3oVfmAXBq95dLpGu), [tópicos oncológicos não pactuados](https://drive.google.com/drive/folders/1caRXjHnsvg81BIvi7OgHS4g6oIBn1mpM) e [tópicos objetivos por medicamento e indicação](https://drive.google.com/drive/folders/1Aa1CNkB0kKjDBATcxlfn0O5GP86h6DcP).
+- [Tópicos de medicamentos oncológicos](https://drive.google.com/drive/folders/1AcYyRuFz08cjdJdD3oVfmAXBq95dLpGu) e [tópicos objetivos por medicamento e indicação](https://drive.google.com/drive/folders/1Aa1CNkB0kKjDBATcxlfn0O5GP86h6DcP).
 - [Serviços de Oncologia no SUS — informações gerais](https://docs.google.com/document/d/1Wi-rfI6JwktxdTbup9bcmneANOyQfZqK1Ak9IpzwHb8/edit). Use a orientação institucional como guia de pesquisa e confira vigência, lista e indicação nas fontes oficiais.
 
 ## Manual e inventário
@@ -13,18 +13,15 @@
 
 Registre a seção consultada de cada fonte. Se uma delas estiver inacessível, indique a lacuna e prossiga nas etapas que puderem ser fundamentadas. Trate os exemplos como material institucional e comprove os fatos pelos autos.
 
-## Modelos de contestação de oncológicos não pactuados
+## Modelo de contestação
 
-| Enquadramento e ramo atual | Documento |
-|---|---|
-| Não pactuado — Justiça Estadual | [CNT — Oncológico Não Pactuado — Justiça Estadual](https://docs.google.com/document/d/1rfTXEV4qkU1uspWT8T7r2LE3hjxK131CVdZSjUl777s/edit) |
-| Não pactuado — Justiça Federal | [CNT — Oncológico Não Pactuado — Justiça Federal](https://docs.google.com/document/d/1KTHOblu7FHtHpduIHx00fQDE5UNrO2Paw3z8g0wOSQ4/edit) |
+Há um único modelo, estadual: [CNT — Oncológico Compra Descentralizada — CDSP MED](https://docs.google.com/document/d/1d1HnzoLgHKMZSHQFyU-1UA_5iB6w1PaMc0dM1cXzDq4/edit). Confirme que segue vigente, leia todos os trechos aplicáveis e registre link, versão e data da consulta.
 
-Em cada caso, confirme que o documento segue vigente no acervo, leia todos os trechos aplicáveis e registre link, versão e data da consulta. Dê prioridade à versão expressamente indicada pelo usuário. Homônimos fora da pasta exigem confirmação de origem e escopo. Data de modificação, rótulo ou coincidência de título não confirmam que a cópia é modelo vigente.
+## Lista de compra descentralizada
 
-A variante estadual pode conter preliminar de declínio. Considere o juízo efetivo para selecionar o texto e fundamente separadamente a competência defendida. Aplique a matriz apenas depois de confirmar a incorporação para a indicação litigada e a ausência de pactuação da responsabilidade financeira na CIT. A indisponibilidade na unidade, a ausência em lista geral ou a falta de informação nos autos não comprovam, por si sós, ausência de pactuação. Se o enquadramento for outro, registre a hipótese e encerre este fluxo para o item. Se houver incerteza, registre a lacuna antes da seleção.
-
-O tópico objetivo deve abranger a indicação e o recorte clínico do caso. Se houver mais de um tópico aparente, confira texto, indicação, linha, biomarcador, estágio, formulação e vigência antes de escolher. Leia também os tópicos subjetivos e preliminares compatíveis, inclusive requerimento à rede oncológica, negativa, habilitação do serviço, plano privado, laudo, possibilidade de substituição e incapacidade financeira quando pertinentes. O catálogo não substitui a leitura da fonte.
+- [Serviços de Oncologia no SUS — informações gerais](https://docs.google.com/document/d/1Wi-rfI6JwktxdTbup9bcmneANOyQfZqK1Ak9IpzwHb8/edit): seção "AF-ONCO: Compra descentralizada / Ata de Negociação Nacional / APAC ou AIH" e a situação excepcional de aquisição descentralizada na modalidade III. A lista tem data de atualização própria (29/07/2026 na leitura de 16/12/2026): confirme atos posteriores.
+- [pasta de pesquisas sobre descentralizados](https://drive.google.com/drive/folders/183_bJswOaB9oXeAN_40Olkoo71AtxaWd): material de apoio à pesquisa, inclusive esquemas quimioterápicos.
+- A nota individual do NATJus dos autos. Divergência entre ela e as listas é pendência a registrar.
 
 ## Fontes oficiais para o caso concreto
 

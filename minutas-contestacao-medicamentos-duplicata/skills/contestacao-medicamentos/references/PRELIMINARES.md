@@ -1,28 +1,26 @@
-# Preliminares da contestação de medicamento oncológico não pactuado
+# Preliminares da contestação de medicamento oncológico de compra descentralizada
 
-Leia a versão vigente do modelo estadual ou federal e preserve a ordem, os títulos completos, o texto fixo e a formatação. Escolha as alternativas do modelo conforme os autos. Os exemplos, marcações e recortes de referência servem para localizar campos e reproduzir o padrão de apresentação. Os dados e a prova são do processo em análise.
+Leia o modelo estadual vigente e preserve a ordem, os títulos completos, o texto fixo e a formatação. Escolha as alternativas conforme os autos. Não há preliminar de competência federal.
 
 ## Plano de saúde privado — permanência para decisão humana
 
 - Mantenha na minuta o tópico integral **PACIENTE BENEFICIÁRIO DE PLANO DE SAÚDE PRIVADO. ILEGITIMIDADE PASSIVA DA FAZENDA PÚBLICA. TRATAMENTO ONCOLÓGICO: RESPONSABILIDADE PRIMÁRIA DO CONVÊNIO MÉDICO.** Preserve o complemento de precedentes/artigos e o texto fixo. A eventual retirada é decisão humana.
 - Examine autos, inclusive o campo Convênio de laudos e exames, e preencha somente os campos sustentados por prova. Identifique vínculo, operadora, cobertura pertinente, requerimento e resposta quando documentados, com ID e página. Uma menção isolada a convênio, atendimento particular ou orçamento não comprova plano ou cobertura. Se faltar suporte ou houver prova contrária, mantenha o tópico reservado e identifique a limitação em laranja na primeira página. Não preencha como fato o que ficou pendente de revisão humana.
 
-## Competência federal — custo anual de 210 salários mínimos
-
-- Calcule para a indicação, medicamento e apresentação da receita, de acordo com [Cálculos](CALCULOS.md). Use para competência o PMVG na alíquota de ICMS zero, consultado diretamente no BI da CMED. Confira regra, modulação, medicamentos cumulados quando aplicável, salário mínimo e ato oficial do marco pertinente. Calcule o limiar em 210 salários mínimos.
-- Na variante estadual, mantenha a preliminar de competência federal se o cálculo comprovar o gatilho e a regra temporal incidir. Em caso de resultado exatamente igual ao limite, confira o critério de igualdade do Tema 1234 e assinale em laranja a diferença em relação à palavra “superior” no título institucional, sem reescrevê-lo por iniciativa própria. Com resultado inferior, retire a preliminar. Com cálculo inconclusivo, registre a pendência em laranja e reserve esses campos para revisão. Na variante federal, use a análise na parte correspondente do modelo e respeite o juízo efetivo.
-- Preencha o nome do medicamento no parágrafo inicial. No trecho do ano, escolha apenas a alternativa aplicável e confira o ano do ajuizamento, a vigência, o salário mínimo, o ato normativo e o total de 210 salários mínimos. Não propague datas ou atos de outro ano a partir dos exemplos do modelo.
-- Lance o nome, a apresentação e o valor unitário do painel no campo de preço. No espaço seguinte, insira o recorte do BI com apresentação, valor, filtro/alíquota, data-base e vigência visíveis, quando exibidos. No campo de quantidade, transcreva o trecho da prescrição que comprove concentração, posologia e cronograma, com ID e página. Se o pedido divergir da receita, indique a diferença e fundamente a quantidade utilizada.
-- Preencha o valor anual e substitua a memória de exemplo pela do caso. Identifique apresentações, quantidade por dose/ciclo e no ano, caixas ou frascos necessários, perdas quando cabíveis, preços, subtotais, custo anual, limite aplicável e diferença. Faça a memória quando a preliminar for mantida, inclusive nos cálculos complexos. Remova as instruções de edição e os valores exemplificativos nos campos concluídos.
+O texto fixo do modelo é mantido como está, por decisão do usuário (16/12/2026). Ele afirma que os medicamentos não estão incorporados, o que diverge do relatório da peça: não reescreva; registre a divergência em laranja na primeira página.
 
 ## Juizado Especial da Fazenda Pública
 
 - Siga o [tópico institucional 03](https://docs.google.com/document/d/1OqYhvEdI45PNQA8NP6JT-5mYPg1eoe1ectS9VoyMpI8/edit). Confira a base processual própria, o limite de até 60 salários mínimos, a comarca, a unidade, o rito, a idade, a representação e as ressalvas do manual, inclusive a atuação do Ministério Público. Observe as ressalvas do tópico para menor e feito já no Juizado. Se a competência depender de acolhimento de impugnação do valor, apresente-a como hipótese. Use apenas a alternativa do ano pertinente. Deixe a frase preenchida do valor da causa em preto, com o montante em negrito. Quando o campo pedir prova do valor da causa dos autos, transcreva o trecho correspondente, com ID e página.
 - Leia o [complemento institucional de Juizados das Comarcas](https://docs.google.com/document/d/1W_0jz4JraH2IeMF1V46QwwHV9g9VZ2M-Yz50oCB7Bns/edit). Use a comarca comprovada nos autos e inclua os recortes institucionais que demonstrem o Juizado e a estrutura aplicável. Em Várzea Grande, use as duas imagens do complemento quando cabíveis. Se já tramitar no Núcleo de Justiça Digital da Saúde Pública em procedimento comum e couber o Juizado, utilize o complemento do Núcleo e trate da adequação da classe e do rito no próprio órgão. Confira título, recortes e paginação.
 
+## Remessa ao Núcleo de Justiça Digital da Saúde Pública
+
+- Mantenha **AÇÃO DE SAÚDE CONTRA O ESTADO DE MATO GROSSO. REMESSA PARA O NÚCLEO DE JUSTIÇA DIGITAL DA SAÚDE PÚBLICA** somente se a parte autora não for criança ou adolescente e o processo ainda não tramitar no Núcleo. Preserve o texto fixo. Sem comprovação da idade, registre a pendência em laranja.
+
 ## Impugnação ao valor da causa
 
-- Use [Cálculos](CALCULOS.md), com a finalidade valor da causa, a receita e os orçamentos dos autos. Consulte o BI da CMED para a apresentação pertinente, confirme a alíquota aplicável à finalidade e compare bases equivalentes. Indique o valor original, a quantidade, o critério de redução e o valor proposto. Use a alternativa da peça correspondente aos valores apurados, preencha o valor no título e nos campos pertinentes e transcreva os trechos pertinentes da receita e dos orçamentos dos autos nos locais previstos, com ID e página. Insira o recorte do BI da CMED consultado conforme a orientação de Cálculos. Trate o cálculo de competência e o de valor da causa como memórias distintas.
+- Use [Cálculos](CALCULOS.md). Tome primeiro o valor informado na nota individual do NATJus, transcrito com ID e página. Somente se ela não o trouxer, consulte o BI da CMED (PMVG, ICMS 17%, como no modelo) e insira o recorte. Indique o valor original, a quantidade, o critério de redução e o valor proposto. Transcreva os trechos pertinentes da receita e dos orçamentos, com ID e página. Retire as instruções de edição e as imagens de exemplo do modelo.
 
 ## Requerimento à Central de Regulação em Oncologia — permanência para decisão humana
 
@@ -42,4 +40,5 @@ Leia a versão vigente do modelo estadual ou federal e preserve a ordem, os tít
 
 ## Conferência
 
-Confira no arquivo salvo os dois tópicos reservados, os gatilhos dos demais, os campos preenchidos, as transcrições cotejadas com os autos, a integridade dos recortes institucionais e a correspondência com os pedidos do modelo. Registre ajustes e pendências em laranja na primeira página. 
+Confira no arquivo salvo os dois tópicos reservados, os gatilhos dos demais, os campos preenchidos, as transcrições cotejadas com os autos, a integridade dos recortes institucionais e a correspondência com os pedidos do modelo. Registre ajustes e pendências em laranja na primeira página.
+

@@ -1,10 +1,15 @@
 # Memória de cálculo para medicamentos oncológicos
 
-Separe consumo, custo anual para competência, valor da causa, Juizado e custo de eventual execução. Confira a regra e o marco temporal para cada finalidade, inclusive critério de cumulação. Para a hipótese sujeita ao item 1 do Tema 1234, confira cálculo anual, PMVG na alíquota zero e salário mínimo do marco pertinente. Confira a apresentação, a data-base do painel e a regra oficial para ausência de preço. Não use automaticamente essa métrica para as demais finalidades.
+## Ordem das fontes de valor
+
+1. Valor informado na nota individual do NATJus dos autos, transcrito com ID e página e com a apresentação e a data-base que ela indicar.
+2. Somente se a nota não trouxer o valor, painel BI da CMED (PMVG, ICMS 17%, como no modelo).
+
+Diferença relevante entre o valor do NATJus e a apresentação prescrita é pendência a registrar. Não há cálculo de 210 salários mínimos para competência neste plugin. Separe consumo, valor da causa, Juizado e custo de execução.
 
 ## Consulta de preços no BI da CMED
 
-Quando o cálculo exigir preço CMED, consulte diretamente o [Painel BI da CMED](https://app.powerbi.com/view?r=eyJrIjoiYjZkZjEyM2YtNzNjYS00ZmQyLTliYTEtNDE2MDc4ZmE1NDEyIiwidCI6ImI2N2FmMjNmLWMzZjMtNGQzNS04MGM3LWI3MDg1ZjVlZGQ4MSJ9&pageName=ReportSection20c576fb69cd2edaea29), na página **Consulta de Preço Máximo ao Governo (PMVG)**. Use a consulta no painel sem baixar planilhas ou tabelas. Filtre pelo princípio ativo, produto ou registro e confirme concentração, forma farmacêutica e quantidade por embalagem. Para o Tema 1234, confirme a linha de ICMS 0%. Para outra finalidade, selecione e confirme a alíquota aplicável. Registre data da consulta, data de atualização, período de validade exibido, apresentação, registro, preço e filtros usados. Insira na minuta o recorte oficial e legível do resultado do BI no campo previsto, junto ao valor utilizado e à memória correspondente. Mantenha visíveis a apresentação e a quantidade por embalagem, o registro, o PMVG, o filtro de UF ou alíquota e a atualização e vigência exibidas. Identifique expressamente quando o painel exibir uma referência histórica e use a vigência pertinente ao cálculo. Compare o PMVG e o orçamento da inicial pela mesma apresentação ou pelo mesmo quantitativo, com equivalência demonstrada. Se a linha, a alíquota ou a vigência relevante não puder ser confirmada no BI, indique a pendência e seu efeito no cálculo.
+Quando a nota do NATJus não trouxer o valor, consulte diretamente o [Painel BI da CMED](https://app.powerbi.com/view?r=eyJrIjoiYjZkZjEyM2YtNzNjYS00ZmQyLTliYTEtNDE2MDc4ZmE1NDEyIiwidCI6ImI2N2FmMjNmLWMzZjMtNGQzNS04MGM3LWI3MDg1ZjVlZGQ4MSJ9&pageName=ReportSection20c576fb69cd2edaea29), na página **Consulta de Preço Máximo ao Governo (PMVG)**. Filtre pelo princípio ativo, produto ou registro e confirme concentração, forma farmacêutica, embalagem e ICMS 17%. Registre data da consulta, data-base, vigência, apresentação, registro, preço e filtros. Insira o recorte legível do resultado no campo previsto. Se a linha não puder ser confirmada, indique a pendência.
 
 ## Memória de consumo e custo
 

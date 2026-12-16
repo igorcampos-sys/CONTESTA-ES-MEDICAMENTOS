@@ -1,6 +1,6 @@
 ---
 name: checklist-contestacao-medicamentos
-description: Inserir na primeira página da contestação de medicamento oncológico não pactuado, depois de montada, um checklist de conferência em lista com marcadores, com as preliminares e os tópicos de mérito inseridos e os tópicos do modelo excluídos, com o motivo. Executar automaticamente ao fim da montagem e quando o usuário pedir "checklist da peça", "lista do que foi inserido" ou "atualize o checklist".
+description: Inserir na primeira página da contestação de medicamento oncológico de compra descentralizada, depois de montada, um checklist de conferência em lista com marcadores, com as preliminares e os tópicos de mérito inseridos e os tópicos do modelo excluídos, com o motivo. Executar automaticamente ao fim da montagem e quando o usuário pedir "checklist da peça", "lista do que foi inserido" ou "atualize o checklist".
 ---
 
 > **Regra permanente de 09/12/2026 — NATJus e documentos dos autos: transcrever.** Aprovada pelo usuário; prevalece sobre qualquer orientação anterior em conflito. Trechos do NATJus (e do laudo e demais documentos dos autos) entram na peça **transcritos, em texto preto e sem grifo** (sem amarelo ou outra cor de destaque), **nunca como recorte, print ou imagem**. Onde estas instruções disserem recorte, captura, print, imagem ou grifo de documento dos autos, leia: transcrição em texto preto, sem grifo. Identificar o documento, ID e página; transcrever pergunta, resposta e continuação, mantendo as ressalvas que alterem o sentido; marcar supressões com [...]. A lista síntese "Percebe-se, pois, que o NatJus reforça…" deve corresponder às respostas transcritas. Não alcança as imagens que já integram o modelo e os tópicos institucionais, o bloco reservado ao humano nem o destaque do checklist interno.
@@ -23,7 +23,7 @@ Use os títulos dos tópicos exatamente como estão na peça (ou no modelo, para
 
 1. **Preliminares inseridas**: cada preliminar presente na peça, inclusive tópicos mantidos integralmente para decisão humana (indique "reservado para decisão humana").
 2. **Mérito inserido**: cada tópico e subtópico de mérito presente na peça, inclusive os subsidiários efetivamente adotados.
-3. **Tópicos do modelo excluídos**: cada tópico ou alternativa retirada, com o motivo em uma linha (ex.: "tópico de incorporação retirado — marco de 270 dias vencido", "pedido à União retirado — custo anual abaixo de 210 salários mínimos").
+3. **Tópicos do modelo excluídos**: cada tópico ou alternativa retirada, com o motivo em uma linha (ex.: "desnecessidade da ação retirada — sem prova de fornecimento").
 
 Não inclua dados do caso, cálculos, transcrições ou narrativa dos fatos. Não acrescente fundamentação, avaliação de mérito nem recomendação. Item incerto recebe ☐ e "PENDENTE — conferir", sem afirmar que foi inserido.
 

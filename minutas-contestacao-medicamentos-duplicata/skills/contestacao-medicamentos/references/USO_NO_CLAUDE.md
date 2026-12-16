@@ -18,5 +18,5 @@ Use `contestacao-medicamentos` para o fluxo completo ou para a etapa solicitada.
   institucionais aplicáveis ou o acesso correspondente. Para edição direta, confirme
   que a ferramenta permite preservar a formatação e alterar o documento vinculado correto.
 - No Claude, use os recursos autorizados e disponíveis na sessão e registre eventuais
-  limitações. Preserve as condições de consulta, a aprovação do modelo e do plano,
+  limitações. Preserve as condições de consulta, o plano,
   as exigências de revisão e o escopo de autorização da tarefa.

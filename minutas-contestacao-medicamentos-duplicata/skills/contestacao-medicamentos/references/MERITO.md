@@ -1,37 +1,18 @@
-# Mérito da contestação de oncológico não pactuado
+# Mérito da contestação de oncológico de compra descentralizada
 
-Leia o modelo vigente da Justiça Estadual ou Federal. Preserve a ordem, os títulos completos, os complementos de precedentes, os parágrafos fixos e a formatação. Preencha somente campos casuísticos que tenham suporte. Indique na primeira página, em laranja, os tópicos e os campos reservados para decisão ou preenchimento humano. Os exemplos do modelo servem de referência de montagem.
+Leia o modelo estadual vigente. Preserve a ordem, os títulos completos, os parágrafos fixos e a formatação. Preencha somente campos com suporte nos autos. Indique na primeira página, em laranja, os campos reservados para decisão ou preenchimento humano.
 
-## Medicamento ainda em fase de incorporação
+## Desnecessidade da ação — medicamento já fornecido
 
-- Consulte a Conitec e confirme no DOU a data de publicação da portaria de incorporação para o medicamento e a indicação demandados. Para selecionar este tópico do modelo, some exatamente 270 dias corridos à data da publicação e registre a fonte, a data inicial, a data final e a data de ajuizamento usada na comparação. Distinga esse critério de seleção do tópico dos prazos legais de análise e oferta e da situação da pactuação financeira na CIT.
-- Se na data de ajuizamento o prazo de 270 dias ainda estiver em curso ou a ação tiver sido ajuizada no próprio dia final, mantenha **SOLICITAÇÃO DE MEDICAMENTO AINDA EM FASE DE INCORPORAÇÃO. IMPOSSIBILIDADE. RESPEITO AOS PRAZOS ADMINISTRATIVOS DO SISTEMA ÚNICO DE SAÚDE.** Preserve o título, o complemento institucional, o texto fixo, a ordem e a formatação. Preencha o nome do medicamento no primeiro campo casuístico. Na lista institucional, conserve somente os critérios cujo descumprimento os autos sustentem, com ID e página. No último campo, preencha o medicamento, a data de publicação da incorporação e a data final dos 270 dias. Retire as instruções de edição e substitua os exemplos nos campos preenchidos.
-- Se a data de ajuizamento for posterior à data final, retire todo o tópico, incluindo título, texto, instruções e exemplos, e os pedidos que dependam exclusivamente dele. Preserve os pedidos com fundamento autônomo. Se o marco inicial ou a data de comparação estiverem sem confirmação, registre a pendência em laranja na primeira página e deixe a seleção do tópico pendente até poder calcular.
+- Mantenha **DESNECESSIDADE DA AÇÃO: MEDICAMENTO FORNECIDO REGULARMENTE A PARTE AUTORA. PRINCÍPIO DE CAUSALIDADE** somente se os autos comprovarem o fornecimento efetivo antes da citação do Estado, ou pelo Ministério da Saúde sem intervenção do Estado.
+- Escolha apenas a alternativa comprovada, transcreva a prova com ID e página e retire a instrução "USAR SE". Sem prova, retire o tópico.
 
-## Alternativas disponíveis e possibilidade de substituição
+## Ausência de requerimento à Central de Oncologia — mérito
 
-- Preserve o tópico **MEDICAMENTO NÃO PACTUADO. EXISTÊNCIA DE OUTRAS ALTERNATIVAS DISPONÍVEIS. IMPOSSIBILIDADE DE SUBSTITUIÇÃO: INEXISTÊNCIA.** e sua fundamentação fixa.
-- Para o parágrafo casuístico do PCDT, consulte a fonte oficial vigente e confirme a doença, a indicação e o recorte clínico comprovado, incluindo linha, estágio e biomarcador quando pertinentes. Se localizar o PCDT aplicável e o tratamento específico, preencha somente o campo previsto com essas informações e identifique a seção da fonte. Distinga alternativas previstas em protocolo de disponibilidade efetiva e da possibilidade de substituição para o paciente.
-- Se não localizar o PCDT aplicável ou não puder identificar nele o tratamento específico do caso, deixe integralmente como está no modelo o parágrafo casuístico reservado, com seu texto de referência, formatação e cor. Marque em laranja na primeira página que o preenchimento é humano. O exemplo que permanecer na reserva não serve como fundamento do caso. Não o transponha para cálculos, síntese factual ou pedidos.
-
-## Requerimento administrativo à Central de Oncologia — mérito
-
-- Preserve o tópico **AUSÊNCIA DE REQUERIMENTO ADMINISTRATIVO À CENTRAL DE ONCOLOGIA DO SUS. NEGATIVA DE FORNECIMENTO: INEXISTÊNCIA.** e seu complemento institucional. Reutilize a análise de [Requerimento à Central de Regulação em Oncologia](PRELIMINARES.md#requerimento-à-central-de-regulação-em-oncologia--permanência-para-decisão-humana), com identificação de medicamento, destinatário, ente que respondeu, protocolo e resposta, se houver, com ID e página. Os tópicos de mérito e preliminar têm seus próprios campos e estrutura.
-- Se os autos sustentarem uma alternativa factual prevista no modelo, mantenha essa alternativa e preencha seus campos com prova, preservando o restante do tópico. A existência de pedido ou resposta a outro destinatário deve ser reconhecida expressamente quando comprovada. Se nenhuma alternativa se ajustar com segurança, mantenha o tópico para preenchimento humano, com o bloco reservado no formato institucional e indicação em laranja na primeira página. Não adapte uma alternativa por analogia para afirmar ausência de requerimento ou negativa.
-
-## Laudo médico — requisitos e prova
-
-- Preserve o título **MEDICAMENTO NÃO PACTUADO. LAUDO SUPERFICIAL, GENÉRICO E SEM OS REQUISITOS MÍNIMOS. LAUDO FUNDAMENTADO E CIRCUNSTANCIADO: INEXISTÊNCIA.**, o complemento institucional e a fundamentação fixa. Limite a adaptação à seleção e ao preenchimento dos quesitos institucionais e à transcrição dos trechos pertinentes do laudo no espaço previsto. Preserve também a frase que introduz os quesitos, a chamada da prova e o fecho institucional. Concentre a análise de alternativas terapêuticas no tópico próprio.
-- Confira o laudo integral e seus complementos. Registre, por elemento, se está presente, ausente ou não verificado, com ID e página. Examine separadamente fundamentação técnica e científica, histórico do tratamento, data do início do acompanhamento, evolução clínica, medicamentos, posologia e duração. Confira ainda a data de emissão, identificação e CRM do médico, assinatura pertinente à forma eletrônica ou manuscrita, carimbo ou número de registro quando aplicável, contato e endereço. Aplique as alternativas do próprio modelo conforme o documento. Uma deficiência parcial não autoriza afirmar que todos os critérios do mesmo marcador faltam.
-- Mantenha apenas os itens e elementos comprovadamente deficientes. Preserve a formulação institucional dos trechos aplicáveis e retire da lista as alternativas atendidas ou sem suporte probatório. Mantenha os quesitos aplicáveis em lista com pontos pretos, na ordem do modelo. Se um quesito agrupar vários elementos, mantenha apenas os elementos comprovadamente faltantes e preserve os trechos institucionais e seus negritos. Deixe o texto e os pontos em preto. A análise do laudo serve para selecionar os quesitos e os trechos a transcrever. Use exclusivamente a fundamentação fixa do modelo neste tópico. Quando não for possível apontar deficiência comprovada, reserve o preenchimento para decisão humana e indique o motivo em laranja na primeira página.
-- Depois de “Tais vícios são observados a partir da simples leitura do documento trazido aos autos:”, transcreva literalmente os trechos pertinentes do próprio laudo, com ID e página. Inclua o contexto e as continuações necessárias para avaliar as deficiências apontadas. Se faltar laudo legível ou prova suficiente, preserve a reserva e registre a pendência em laranja. Fundamente a seleção dos quesitos na leitura do próprio laudo.
+- Use **AUSÊNCIA DE REQUERIMENTO ADMINISTRATIVO À CENTRAL DE ONCOLOGIA DO SUS. NEGATIVA DE FORNECIMENTO: INEXISTÊNCIA** quando a solicitação administrativa não tiver sido feita a uma UNACON. Retire a instrução "USAR SE".
+- Escolha a alternativa factual compatível com os documentos e, na lista, mantenha só os itens comprovados, com transcrição, ID e página. Reconheça expressamente pedido ou resposta a outro destinatário. Se nenhuma alternativa se ajustar, reserve para preenchimento humano e marque em laranja.
 
 ## Mérito subsidiário
-
-### Responsabilidade primária da União
-
-- Mantenha **MEDICAMENTO NÃO PACTUADO. CUSTO SUPERIOR A 210 SALÁRIOS MÍNIMOS. RESPONSABILIDADE PRIMÁRIA DA UNIÃO.** e o complemento institucional somente se o custo anual do tratamento atingir ou ultrapassar 210 salários mínimos, conforme a memória de competência em [Cálculos](CALCULOS.md). Reaproveite a receita, o PMVG com ICMS zero consultado no BI da CMED e o salário mínimo do marco aplicável. Para resultado exatamente no limite, preserve o título e indique em laranja a diferença entre “superior” no título e o critério de igualdade.
-- Se o custo ficar abaixo do limite, retire todo o tópico da minuta. Se faltarem elementos para comprovar o patamar, registre em laranja a pendência e deixe o bloco fora da montagem até a confirmação. Confira os pedidos correspondentes e sinalize eventuais divergências com o texto fixo da conclusão.
 
 ### Tratamento fora da rede habilitada UNACON/CACON
 
@@ -49,4 +30,4 @@ Leia o modelo vigente da Justiça Estadual ou Federal. Preserve a ordem, os tít
 
 ## Conferência
 
-Verifique a aplicação do marco de 270 dias, o preenchimento integral do tópico aplicável ou sua retirada completa com os pedidos que dependam exclusivamente dele. Confira a integridade dos campos reservados, a compatibilidade da alternativa administrativa, a correspondência entre cada quesito e os trechos transcritos do laudo, os pontos pretos, a redação institucional, o limite anual da União, o local e vínculo do tratamento e, quando pertinente, o rito e a prova documental do fornecimento estadual. Confira o arquivo salvo e o registro das reservas em laranja na primeira página.
+Verifique o gatilho de cada tópico, a alternativa factual escolhida, as transcrições, o local e vínculo do tratamento, o rito e a prova do fornecimento. Confirme que não há tópico de laudo, fase de incorporação, alternativas ou responsabilidade da União.
