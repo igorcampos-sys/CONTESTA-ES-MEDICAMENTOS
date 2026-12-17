@@ -1,6 +1,6 @@
 {
   "name": "minutas-contestacao-medicamentos-duplicata",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Fluxo da CDSP/PGE-MT para analisar, elaborar e conferir contestações de medicamentos oncológicos incorporados ao SUS para a indicação prescrita, de aquisição descentralizada ou por Ata de Negociação Nacional no AF-Onco.",
   "author": {
     "email": "igorcampos@pge.mt.gov.br",

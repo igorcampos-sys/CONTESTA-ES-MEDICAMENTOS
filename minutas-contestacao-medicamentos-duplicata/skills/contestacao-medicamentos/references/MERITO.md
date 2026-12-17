@@ -4,29 +4,34 @@ Leia o modelo estadual vigente. Preserve a ordem, os títulos completos, os par�
 
 ## Desnecessidade da ação — medicamento já fornecido
 
-- Mantenha **DESNECESSIDADE DA AÇÃO: MEDICAMENTO FORNECIDO REGULARMENTE A PARTE AUTORA. PRINCÍPIO DE CAUSALIDADE** somente se os autos comprovarem o fornecimento efetivo antes da citação do Estado, ou pelo Ministério da Saúde sem intervenção do Estado.
-- Escolha apenas a alternativa comprovada, transcreva a prova com ID e página e retire a instrução "USAR SE". Sem prova, retire o tópico.
+- Mantenha **DESNECESSIDADE DA AÇÃO: MEDICAMENTO FORNECIDO REGULARMENTE A PARTE AUTORA. PRINCÍPIO DE CAUSALIDADE: REGRA MÁXIMA PARA A RESPONSABILIDADE PELOS HONORÁRIOS.** quando algum documento dos autos comprovar o fornecimento do medicamento. Sem essa prova, retire o tópico inteiro. Retire a instrução "USAR SE".
+- Verifique nos documentos, e no que as próprias peças dos autos descrevem, quem forneceu e quando, e mantenha uma só frase:
+  - fornecido pelo Ministério da Saúde, sem intervenção do Estado: "Isto porque houve o fornecimento efetivo do fármaco pelo Ministério da Saúde, sem qualquer intervenção do Estado de Mato Grosso.";
+  - fornecido antes da citação do Estado: "Isto porque houve o fornecimento efetivo do fármaco antes mesmo da citação do Estado de Mato Grosso."
+- Retire o "ou" e a frase não usada. Se o fornecimento não se encaixar em nenhuma das duas (por exemplo, pelo Estado depois da citação) ou a data não estiver provada, não use nenhuma delas: retire o tópico e registre o motivo em laranja na primeira página.
+- Logo abaixo, discorra sobre o fornecimento no parágrafo "Conforme as informações dos autos (ID ...)": informe o ID, a página, a data, quem forneceu e o hospital do tratamento, e transcreva a prova. Retire "(adaptar conforme o caso)" e o realce amarelo, com o texto em preto.
+- Confira o parágrafo anterior do modelo sobre a decisão liminar: descreva o que de fato foi decidido, ou retire a menção se não houve liminar.
 
 ## Ausência de requerimento à Central de Oncologia — mérito
 
-- Use **AUSÊNCIA DE REQUERIMENTO ADMINISTRATIVO À CENTRAL DE ONCOLOGIA DO SUS. NEGATIVA DE FORNECIMENTO: INEXISTÊNCIA** quando a solicitação administrativa não tiver sido feita a uma UNACON. Retire a instrução "USAR SE".
+- Mantenha **AUSÊNCIA DE REQUERIMENTO ADMINISTRATIVO À CENTRAL DE ONCOLOGIA DO SUS. NEGATIVA DE FORNECIMENTO: INEXISTÊNCIA.** quando a parte não tiver feito requerimento administrativo a alguma UNACON. Se tiver feito, retire o tópico. Retire a instrução "USAR SE".
 - Escolha a alternativa factual compatível com os documentos e, na lista, mantenha só os itens comprovados, com transcrição, ID e página. Reconheça expressamente pedido ou resposta a outro destinatário. Se nenhuma alternativa se ajustar, reserve para preenchimento humano e marque em laranja.
 
 ## Mérito subsidiário
 
-### Tratamento fora da rede habilitada UNACON/CACON
+### Tratamento em hospital não habilitado
 
-- Mantenha **MEDICAMENTO ONCOLÓGICO. ESCOLHA DE TRATAMENTO EM HOSPITAL NÃO HABILITADO: IMPOSSIBILIDADE. NECESSIDADE E OBRIGATORIEDADE DE ATENDIMENTO NO ÂMBITO DA UNACON/CACON.** e o complemento quando os autos comprovarem que o tratamento oncológico em questão ocorre em hospital particular fora dos serviços habilitados. Compare a unidade demonstrada nos autos com os hospitais listados no modelo institucional e, se necessário, confira sua habilitação nas fontes de [Fontes e modelos](FONTES_E_MODELOS.md). Identifique unidade, vínculo assistencial e prova por ID e página.
-- Se o tratamento ocorrer na rede habilitada, retire o tópico. A natureza privada ou filantrópica de um hospital, um orçamento particular ou um exame isolado não demonstram tratamento fora da rede. Se faltar prova do local de tratamento ou da habilitação, registre a lacuna em laranja e não afirme a hipótese como comprovada.
-- Quando o tópico for mantido, ajuste o parágrafo casuístico em vermelho com os fatos comprovados. Passe esse trecho para preto, na fonte, tamanho e estilo da peça. Não afirme existência de plano de saúde sem prova. Preserve o título, os parágrafos fixos e a lista institucional.
+- Mantenha **MEDICAMENTO ONCOLÓGICO. ESCOLHA DE TRATAMENTO EM HOSPITAL NÃO HABILITADO: IMPOSSIBILIDADE. NECESSIDADE E OBRIGATORIEDADE DE ATENDIMENTO NO ÂMBITO DA UNACON/CACON.** somente se os autos comprovarem tratamento em hospital particular de oncologia sem vínculo com o SUS. Confira a habilitação na lista do modelo e em [Fontes e modelos](FONTES_E_MODELOS.md), com ID e página da prova.
+- Se o tratamento for em hospital de oncologia do SUS (UNACON/CACON), retire o tópico. Sem prova do local ou da habilitação, retire-o e registre em laranja.
+- Mantido o tópico, ajuste o trecho em vermelho aos fatos comprovados e passe-o para preto, na formatação da peça. Não afirme plano de saúde sem prova.
 
-### Reconhecimento da procedência e cumprimento — redução de honorários
+### Reconhecimento da procedência e cumprimento
 
-- Em processo que tramita no Juizado, exclua sempre **RECONHECIMENTO DA PROCEDÊNCIA E CUMPRIMENTO: REDUÇÃO DOS HONORÁRIOS PELA METADE. SANÇÃO PREMIAL.**
-- Fora do Juizado, mantenha o tópico somente com documento nos autos que comprove que o Estado está efetivamente fornecendo o medicamento daquela demanda. Identifique o ente fornecedor e distinga cumprimento estadual de entrega exclusivamente municipal ou federal, aquisição, previsão, estoque e promessa de fornecimento. Sem prova de fornecimento estadual, retire o tópico. A conferência de espontaneidade é própria da respectiva preliminar.
-- Preencha o campo “No caso” com os fatos do documento, identificando o medicamento, quem fornece, a data ou o período, a unidade e a quantidade, quando documentados. No campo destinado à prova dos autos, transcreva literalmente o trecho que demonstra o fornecimento, com ID e página, preservando as ressalvas. Use o texto em preto, com as ênfases institucionais. Retire instruções de edição, exemplos e marcadores residuais dos campos concluídos.
-- O trecho de reconhecimento é para revisão da Procuradoria. Diferencie fornecimento em curso de cumprimento integral da prestação reconhecida. Quando a prova não sustentar integralidade, marque a limitação em laranja e reserve para decisão humana a declaração de cumprimento integral e o pedido de aplicação do art. 90, § 4º, do CPC. Não apresente reconhecimento como praticado fora da minuta.
-- Se a variante lida não contiver o tópico ou apresentar marcação de edição que divergir desses critérios, registre a diferença na primeira página e indique o trecho correspondente do modelo estadual para revisão, sem criar redação jurídica substituta.
+- **Nunca use no Juizado Especial.**
+- Fora do Juizado, mantenha **RECONHECIMENTO DA PROCEDÊNCIA E CUMPRIMENTO: REDUÇÃO DOS HONORÁRIOS PELA METADE. SANÇÃO PREMIAL.** quando os autos comprovarem o cumprimento da obrigação, como a entrega do medicamento à parte autora. Sem informação de cumprimento, retire o tópico inteiro.
+- No trecho "No caso," indicado no modelo, discorra sobre o cumprimento: medicamento, quem entregou, data, quantidade e unidade, com o ID do PJe, a página e a transcrição da prova. Retire o exemplo e as "ORIENTAÇÕES".
+- O cumprimento é o do Estado. Se a entrega tiver sido só do Ministério da Saúde ou do Município, retire o tópico e registre em laranja.
+- Se a prova mostrar entrega parcial (por exemplo, só um ciclo de tratamento continuado), mantenha o tópico e registre em laranja que o cumprimento integral exige confirmação do Procurador.
 
 ## Conferência
 
